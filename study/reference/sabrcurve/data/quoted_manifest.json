@@ -1,0 +1,8 @@
+{
+  "quoted_cost_fit_coefficients.json": "3448b06702b57af7d9a620051adadcbb8570abc69123add699c14ed7b9dc517f",
+  "quoted_cost_fit_daily.npz": "1a90bcaddba746690a33b3dedd74642b48736c2bf3342c3e50ff2a17009dd41d",
+  "quoted_daily_early.npz": "96f1940d6509f74d10fed31441bf044d0a6f0989182efdc65e83b22624bfcb6c",
+  "quoted_daily_extension.npz": "1f8f9c2f7bd63096cf08d8d028dad1b37c5f9e598fa3851f35426672279c3ebb",
+  "quoted_daily_modern.npz": "e25ae9de7d58e57229adfd1c60b1dadf7680c8db2bf9a535dcad4e99ffa6d2d5",
+  "quoted_protocol.json": "79bb34a273addeebc4bafdb4184b96120b7afc40e532680111c1512477addd17"
+}

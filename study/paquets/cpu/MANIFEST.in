@@ -1,0 +1,2 @@
+include compiler_moteur.py
+include src/engine.cpp src/model.h

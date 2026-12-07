@@ -1,0 +1,36 @@
+{
+  "1": {
+    "primary": {
+      "trades": 28119,
+      "sessions": 1828,
+      "first_open": 20190102,
+      "last_open": 20261203,
+      "rmse": 53.37274425067186,
+      "best": 53.8974178211052,
+      "label": "risk_bartlett/3/0.5/rolling/scaled",
+      "gain": 0.9734669890398506,
+      "reduction_bp": 0.5246735704333432,
+      "target_1pct_rmse": 53.35844364289415,
+      "target_2pct_rmse": 52.819469464683095,
+      "low": -0.2886428291383774,
+      "high": 1.3677629503655024
+    }
+  },
+  "2": {
+    "primary": {
+      "trades": 23755,
+      "sessions": 1731,
+      "first_open": 20190102,
+      "last_open": 20261202,
+      "rmse": 53.59329106990535,
+      "best": 53.462000579710214,
+      "label": "cost_bartlett/3/0.06/rolling/scaled",
+      "gain": -0.24557721142399735,
+      "reduction_bp": -0.13129049019513417,
+      "target_1pct_rmse": 52.92738057391311,
+      "target_2pct_rmse": 52.39276056811601,
+      "low": -3.6101864623748465,
+      "high": 1.7717732492938976
+    }
+  }
+}

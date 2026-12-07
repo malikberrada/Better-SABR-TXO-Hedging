@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-05T18:16:16.120416+00:00",
+  "training_cutoff": "20181231",
+  "n_training": 19879,
+  "reference_release_sha256": "5ab3d4d891282688a4332457dec4b27e4e69c5a8aac1ceb7035181a320b441b6",
+  "development_features_sha256": "7db7d35c5dde6f2b4dc205754c6e3bbc86f3b8635daca566e951a627d0476d4d",
+  "files": {
+    "floor_data.py": "d1c061515755a926d3fa2e2e20ac10ee2cdf9a7caf59768af7a87a30339f9f52",
+    "floor_model.py": "3b2f9399c1f03e0f232dada25cef050468ef0f57fe69ee8b3f751c995002ff1d",
+    "floor_tree.py": "1289d8634554c19b1885216e4f0a6439b6a68b1f5ee9a3156e2a3e1561adec66",
+    "floor_fit.py": "88e3cd91f5036f7751da96e8f7289c991217d2f2bf687420730c94deb41fe81c",
+    "floor_eval.py": "23e8e0e40848ffb02c734f72a0854566b5fbdcceb1a0d5046a07c8c7586873fe",
+    "data/floor_protocol.json": "5654aae307e2cdf07f73b2371fe45d23169eae8a67e921b45979adb18abbae49",
+    "data/floor_fitted.json": "c52cedd85e2419b6c133e0f427ee76c028e9d0f7a89c4bee87d43163778e8a24",
+    "data/quoted_manifest.json": "93ae0cad6801ee8edacf4c6ff76b30d0337c138e84700447273cb3c5747710c8",
+    "data/durable_sources.json": "c7b11bc9a68dfbe6be38ea2b13ef1ded3e9cab44524776c0cb7c44fdc6f3f4e9",
+    "data/quoted_cost_fit_coefficients.json": "3448b06702b57af7d9a620051adadcbb8570abc69123add699c14ed7b9dc517f"
+  }
+}

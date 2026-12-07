@@ -1,0 +1,1638 @@
+{
+  "dates": [
+    20190102,
+    20261204
+  ],
+  "future": [
+    20261207,
+    20271203
+  ],
+  "governing": "Each lower 2.5% percentile must exceed the threshold; 5-session paired circular bootstrap, 10000 replicates, seed 73091, strongest of 123 reselected. Bonferroni on horizons.",
+  "historical_status": "Previously inspected for earlier releases; new selection uses nonreserved outcomes only.",
+  "menu": [
+    "release07",
+    "release09",
+    "bank/physical",
+    "physics/physical",
+    "bank/canonical",
+    "physics/canonical",
+    "bank/spread",
+    "physics/spread",
+    "bank/hybrid",
+    "physics/hybrid",
+    "bank/quotes",
+    "physics/quotes",
+    "liquidation/0.35/0.12/physical/0.35",
+    "liquidation/0.35/0.12/physical/0.8",
+    "liquidation/0.35/0.12/spread/0.35",
+    "liquidation/0.35/0.12/spread/0.8",
+    "liquidation/0.35/0.12/hybrid/0.35",
+    "liquidation/0.35/0.12/hybrid/0.8",
+    "liquidation/0.35/0.12/quotes/0.35",
+    "liquidation/0.35/0.12/quotes/0.8",
+    "liquidation/0.35/0.75/physical/0.35",
+    "liquidation/0.35/0.75/physical/0.8",
+    "liquidation/0.35/0.75/spread/0.35",
+    "liquidation/0.35/0.75/spread/0.8",
+    "liquidation/0.35/0.75/hybrid/0.35",
+    "liquidation/0.35/0.75/hybrid/0.8",
+    "liquidation/0.35/0.75/quotes/0.35",
+    "liquidation/0.35/0.75/quotes/0.8",
+    "liquidation/0.35/3.0/physical/0.35",
+    "liquidation/0.35/3.0/physical/0.8",
+    "liquidation/0.35/3.0/spread/0.35",
+    "liquidation/0.35/3.0/spread/0.8",
+    "liquidation/0.35/3.0/hybrid/0.35",
+    "liquidation/0.35/3.0/hybrid/0.8",
+    "liquidation/0.35/3.0/quotes/0.35",
+    "liquidation/0.35/3.0/quotes/0.8",
+    "liquidation/0.9/0.12/physical/0.35",
+    "liquidation/0.9/0.12/physical/0.8",
+    "liquidation/0.9/0.12/spread/0.35",
+    "liquidation/0.9/0.12/spread/0.8",
+    "liquidation/0.9/0.12/hybrid/0.35",
+    "liquidation/0.9/0.12/hybrid/0.8",
+    "liquidation/0.9/0.12/quotes/0.35",
+    "liquidation/0.9/0.12/quotes/0.8",
+    "liquidation/0.9/0.75/physical/0.35",
+    "liquidation/0.9/0.75/physical/0.8",
+    "liquidation/0.9/0.75/spread/0.35",
+    "liquidation/0.9/0.75/spread/0.8",
+    "liquidation/0.9/0.75/hybrid/0.35",
+    "liquidation/0.9/0.75/hybrid/0.8",
+    "liquidation/0.9/0.75/quotes/0.35",
+    "liquidation/0.9/0.75/quotes/0.8",
+    "liquidation/0.9/3.0/physical/0.35",
+    "liquidation/0.9/3.0/physical/0.8",
+    "liquidation/0.9/3.0/spread/0.35",
+    "liquidation/0.9/3.0/spread/0.8",
+    "liquidation/0.9/3.0/hybrid/0.35",
+    "liquidation/0.9/3.0/hybrid/0.8",
+    "liquidation/0.9/3.0/quotes/0.35",
+    "liquidation/0.9/3.0/quotes/0.8",
+    "liquidation/1.6/0.12/physical/0.35",
+    "liquidation/1.6/0.12/physical/0.8",
+    "liquidation/1.6/0.12/spread/0.35",
+    "liquidation/1.6/0.12/spread/0.8",
+    "liquidation/1.6/0.12/hybrid/0.35",
+    "liquidation/1.6/0.12/hybrid/0.8",
+    "liquidation/1.6/0.12/quotes/0.35",
+    "liquidation/1.6/0.12/quotes/0.8",
+    "liquidation/1.6/0.75/physical/0.35",
+    "liquidation/1.6/0.75/physical/0.8",
+    "liquidation/1.6/0.75/spread/0.35",
+    "liquidation/1.6/0.75/spread/0.8",
+    "liquidation/1.6/0.75/hybrid/0.35",
+    "liquidation/1.6/0.75/hybrid/0.8",
+    "liquidation/1.6/0.75/quotes/0.35",
+    "liquidation/1.6/0.75/quotes/0.8",
+    "liquidation/1.6/3.0/physical/0.35",
+    "liquidation/1.6/3.0/physical/0.8",
+    "liquidation/1.6/3.0/spread/0.35",
+    "liquidation/1.6/3.0/spread/0.8",
+    "liquidation/1.6/3.0/hybrid/0.35",
+    "liquidation/1.6/3.0/hybrid/0.8",
+    "liquidation/1.6/3.0/quotes/0.35",
+    "liquidation/1.6/3.0/quotes/0.8",
+    "joint/balanced/physical",
+    "jointquote/balanced/physical",
+    "joint/balanced/spread",
+    "jointquote/balanced/spread",
+    "joint/balanced/hybrid",
+    "jointquote/balanced/hybrid",
+    "joint/balanced/quotes",
+    "jointquote/balanced/quotes",
+    "guard/balanced",
+    "joint/responsive/physical",
+    "jointquote/responsive/physical",
+    "joint/responsive/spread",
+    "jointquote/responsive/spread",
+    "joint/responsive/hybrid",
+    "jointquote/responsive/hybrid",
+    "joint/responsive/quotes",
+    "jointquote/responsive/quotes",
+    "guard/responsive",
+    "joint/slow/physical",
+    "jointquote/slow/physical",
+    "joint/slow/spread",
+    "jointquote/slow/spread",
+    "joint/slow/hybrid",
+    "jointquote/slow/hybrid",
+    "joint/slow/quotes",
+    "jointquote/slow/quotes",
+    "guard/slow",
+    "joint/unscaled/physical",
+    "jointquote/unscaled/physical",
+    "joint/unscaled/spread",
+    "jointquote/unscaled/spread",
+    "joint/unscaled/hybrid",
+    "jointquote/unscaled/hybrid",
+    "joint/unscaled/quotes",
+    "jointquote/unscaled/quotes",
+    "guard/unscaled",
+    "joint/local/physical",
+    "jointquote/local/physical",
+    "joint/local/spread",
+    "jointquote/local/spread",
+    "joint/local/hybrid",
+    "jointquote/local/hybrid",
+    "joint/local/quotes",
+    "jointquote/local/quotes",
+    "guard/local",
+    "joint/nocostslope/physical",
+    "jointquote/nocostslope/physical",
+    "joint/nocostslope/spread",
+    "jointquote/nocostslope/spread",
+    "joint/nocostslope/hybrid",
+    "jointquote/nocostslope/hybrid",
+    "joint/nocostslope/quotes",
+    "jointquote/nocostslope/quotes",
+    "guard/nocostslope",
+    "joint/physical/physical",
+    "jointquote/physical/physical",
+    "joint/physical/spread",
+    "jointquote/physical/spread",
+    "joint/physical/hybrid",
+    "jointquote/physical/hybrid",
+    "joint/physical/quotes",
+    "jointquote/physical/quotes",
+    "guard/physical",
+    "premium/0.4/0.3/physical",
+    "premium/0.4/0.3/hybrid",
+    "premium/0.4/0.7/physical",
+    "premium/0.4/0.7/hybrid",
+    "premium/1.0/0.3/physical",
+    "premium/1.0/0.3/hybrid",
+    "premium/1.0/0.7/physical",
+    "premium/1.0/0.7/hybrid",
+    "prior09/physical",
+    "prior09/hybrid",
+    "prior09/quotes",
+    "ensemble/stable/0/physical",
+    "ensemble/stable/0/spread",
+    "ensemble/stable/0/adaptive",
+    "ensemble/stable/0/guarded",
+    "ensemble/stable/1/physical",
+    "ensemble/stable/1/spread",
+    "ensemble/stable/1/adaptive",
+    "ensemble/stable/1/guarded",
+    "ensemble/recent/0/physical",
+    "ensemble/recent/0/spread",
+    "ensemble/recent/0/adaptive",
+    "ensemble/recent/0/guarded",
+    "ensemble/recent/1/physical",
+    "ensemble/recent/1/spread",
+    "ensemble/recent/1/adaptive",
+    "ensemble/recent/1/guarded",
+    "ensemble/tail/0/physical",
+    "ensemble/tail/0/spread",
+    "ensemble/tail/0/adaptive",
+    "ensemble/tail/0/guarded",
+    "ensemble/tail/1/physical",
+    "ensemble/tail/1/spread",
+    "ensemble/tail/1/adaptive",
+    "ensemble/tail/1/guarded",
+    "residual/0.25/0.06/physical",
+    "residual/0.25/0.06/spread",
+    "residual/0.25/0.06/mixed",
+    "residual/0.25/0.06/conditional",
+    "residual/0.25/0.35/physical",
+    "residual/0.25/0.35/spread",
+    "residual/0.25/0.35/mixed",
+    "residual/0.25/0.35/conditional",
+    "residual/0.25/1.2/physical",
+    "residual/0.25/1.2/spread",
+    "residual/0.25/1.2/mixed",
+    "residual/0.25/1.2/conditional",
+    "residual/0.75/0.06/physical",
+    "residual/0.75/0.06/spread",
+    "residual/0.75/0.06/mixed",
+    "residual/0.75/0.06/conditional",
+    "residual/0.75/0.35/physical",
+    "residual/0.75/0.35/spread",
+    "residual/0.75/0.35/mixed",
+    "residual/0.75/0.35/conditional",
+    "residual/0.75/1.2/physical",
+    "residual/0.75/1.2/spread",
+    "residual/0.75/1.2/mixed",
+    "residual/0.75/1.2/conditional"
+  ],
+  "quarters": {
+    "1": {
+      "201901": {
+        "exact_123": false,
+        "last_validation_exit": 20181228,
+        "lower_scores": [
+          -3.154935976706791,
+          -3.3340269648373493
+        ],
+        "n_dates": 1139,
+        "names": [
+          "release07",
+          "release09"
+        ],
+        "reserved_used": 0,
+        "trades": 17558,
+        "weights": [
+          0.5594149454378811,
+          0.440585054562119
+        ]
+      },
+      "201904": {
+        "exact_123": false,
+        "last_validation_exit": 20190329,
+        "lower_scores": [
+          -3.360404740314272,
+          -3.562364813401958,
+          -6.014574611734471
+        ],
+        "n_dates": 1140,
+        "names": [
+          "release07",
+          "release09",
+          "joint/physical/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 17934,
+        "weights": [
+          0.5577323511607749,
+          0.4260680573047798,
+          0.01619959153444524
+        ]
+      },
+      "201907": {
+        "exact_123": false,
+        "last_validation_exit": 20190628,
+        "lower_scores": [
+          -3.5666591932453526,
+          -3.89506854266353,
+          -6.091201694504338
+        ],
+        "n_dates": 1146,
+        "names": [
+          "release07",
+          "release09",
+          "joint/physical/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 18558,
+        "weights": [
+          0.5952631454468724,
+          0.3841850880044504,
+          0.020551766548677217
+        ]
+      },
+      "201910": {
+        "exact_123": false,
+        "last_validation_exit": 20190927,
+        "lower_scores": [
+          -3.1875970769719313,
+          -3.480514685990767,
+          -6.015142367276475
+        ],
+        "n_dates": 1145,
+        "names": [
+          "release07",
+          "release09",
+          "joint/physical/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 18893,
+        "weights": [
+          0.5883285070489384,
+          0.3981101259288742,
+          0.013561367022187515
+        ]
+      },
+      "202001": {
+        "exact_123": false,
+        "last_validation_exit": 20191231,
+        "lower_scores": [
+          -3.515269121562806,
+          -3.9247108125627497,
+          -5.79217401998595
+        ],
+        "n_dates": 1143,
+        "names": [
+          "release07",
+          "release09",
+          "joint/physical/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 19228,
+        "weights": [
+          0.6144997468780479,
+          0.3559841695916406,
+          0.029516083530311387
+        ]
+      },
+      "202004": {
+        "exact_123": false,
+        "last_validation_exit": 20200331,
+        "lower_scores": [
+          -0.6586821529238819
+        ],
+        "n_dates": 1144,
+        "names": [
+          "release07"
+        ],
+        "reserved_used": 0,
+        "trades": 19828,
+        "weights": [
+          1.0
+        ]
+      },
+      "202007": {
+        "exact_123": false,
+        "last_validation_exit": 20200630,
+        "lower_scores": [
+          -2.2231319981873074,
+          -3.1484999360278647,
+          -3.9658312589509004
+        ],
+        "n_dates": 1144,
+        "names": [
+          "release07",
+          "release09",
+          "residual/0.25/0.35/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 20309,
+        "weights": [
+          0.7198918501484234,
+          0.20961595599499971,
+          0.0704921938565769
+        ]
+      },
+      "202010": {
+        "exact_123": true,
+        "last_validation_exit": 20200930,
+        "lower_scores": [
+          -5.005463467553919,
+          -6.217401610145611
+        ],
+        "n_dates": 402,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 8724,
+        "weights": [
+          0.8342313365960138,
+          0.16576866340398613
+        ]
+      },
+      "202101": {
+        "exact_123": true,
+        "last_validation_exit": 20201231,
+        "lower_scores": [
+          -6.424818569948137,
+          -6.541857038948006,
+          -8.533441489030517
+        ],
+        "n_dates": 462,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/stable/0/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 10400,
+        "weights": [
+          0.5220214139554648,
+          0.44659731082340326,
+          0.03138127522113202
+        ]
+      },
+      "202104": {
+        "exact_123": true,
+        "last_validation_exit": 20210331,
+        "lower_scores": [
+          -3.5581876636899255,
+          -3.799836007746051,
+          -5.801068091699337
+        ],
+        "n_dates": 514,
+        "names": [
+          "residual/0.75/0.06/spread",
+          "liquidation/0.35/0.12/spread/0.8",
+          "ensemble/recent/0/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 12081,
+        "weights": [
+          0.5634384347354529,
+          0.4082420589851254,
+          0.028319506279421813
+        ]
+      },
+      "202107": {
+        "exact_123": true,
+        "last_validation_exit": 20210630,
+        "lower_scores": [
+          -2.481763114088758,
+          -4.270449848980254,
+          -4.730974161894314
+        ],
+        "n_dates": 572,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 14190,
+        "weights": [
+          0.8757056527274105,
+          0.0806496427624189,
+          0.04364470451017053
+        ]
+      },
+      "202110": {
+        "exact_123": true,
+        "last_validation_exit": 20210930,
+        "lower_scores": [
+          -1.611834635205172,
+          -2.948493038850549,
+          -3.780278031760476
+        ],
+        "n_dates": 633,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 16514,
+        "weights": [
+          0.8171456673829506,
+          0.1374975597335978,
+          0.045356772883451676
+        ]
+      },
+      "202201": {
+        "exact_123": true,
+        "last_validation_exit": 20211230,
+        "lower_scores": [
+          -1.709084225045516,
+          -2.628367686394369,
+          -3.615879574980381
+        ],
+        "n_dates": 694,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 18719,
+        "weights": [
+          0.7287425796958996,
+          0.21392153172087716,
+          0.05733588858322313
+        ]
+      },
+      "202204": {
+        "exact_123": true,
+        "last_validation_exit": 20220331,
+        "lower_scores": [
+          -1.2100860438247187,
+          -2.248262614054971,
+          -3.2919435630066793
+        ],
+        "n_dates": 747,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 20705,
+        "weights": [
+          0.7617223801645563,
+          0.19082308301054235,
+          0.04745453682490125
+        ]
+      },
+      "202207": {
+        "exact_123": true,
+        "last_validation_exit": 20220630,
+        "lower_scores": [
+          -0.5277177773023054,
+          -1.6210264983798128,
+          -2.5426668262732037
+        ],
+        "n_dates": 805,
+        "names": [
+          "liquidation/0.35/0.12/spread/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 22771,
+        "weights": [
+          0.7687146771725796,
+          0.17892646443739757,
+          0.05235885839002275
+        ]
+      },
+      "202210": {
+        "exact_123": true,
+        "last_validation_exit": 20220930,
+        "lower_scores": [
+          0.3402689763228264,
+          -0.9703982446734922,
+          -1.2930314883030265
+        ],
+        "n_dates": 867,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "residual/0.75/0.06/physical",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 24755,
+        "weights": [
+          0.7767007824602191,
+          0.1353005889625697,
+          0.08799862857721122
+        ]
+      },
+      "202301": {
+        "exact_123": true,
+        "last_validation_exit": 20221230,
+        "lower_scores": [
+          0.7147378957812265,
+          -0.3711734422067452,
+          -0.8573606492053879
+        ],
+        "n_dates": 928,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "jointquote/physical/quotes",
+          "ensemble/recent/1/adaptive"
+        ],
+        "reserved_used": 0,
+        "trades": 27226,
+        "weights": [
+          0.7363776937482337,
+          0.17309859993637183,
+          0.09052370631539458
+        ]
+      },
+      "202304": {
+        "exact_123": true,
+        "last_validation_exit": 20230331,
+        "lower_scores": [
+          0.7469442412385593,
+          -0.3762020549862173,
+          -0.5236490587953628
+        ],
+        "n_dates": 979,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "ensemble/recent/1/adaptive",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 29792,
+        "weights": [
+          0.7105086549577498,
+          0.15892823275442328,
+          0.1305631122878269
+        ]
+      },
+      "202307": {
+        "exact_123": true,
+        "last_validation_exit": 20230630,
+        "lower_scores": [
+          0.5943071815115091,
+          -0.21094729746207885,
+          -0.3303248757401867
+        ],
+        "n_dates": 1035,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "residual/0.25/0.06/spread",
+          "ensemble/recent/1/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 32742,
+        "weights": [
+          0.6122896601549582,
+          0.20925065358220932,
+          0.17845968626283257
+        ]
+      },
+      "202310": {
+        "exact_123": true,
+        "last_validation_exit": 20230928,
+        "lower_scores": [
+          0.6272043348376013,
+          -0.15502576631596982,
+          -0.22594956266674654
+        ],
+        "n_dates": 1095,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "ensemble/recent/1/adaptive",
+          "residual/0.25/0.06/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 36193,
+        "weights": [
+          0.597724174854209,
+          0.21064114126913422,
+          0.1916346838766568
+        ]
+      },
+      "202401": {
+        "exact_123": true,
+        "last_validation_exit": 20231229,
+        "lower_scores": [
+          0.4256495511623771,
+          -0.02117199225536354,
+          -0.7386666172236672
+        ],
+        "n_dates": 1155,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "residual/0.25/0.06/spread",
+          "jointquote/physical/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 39496,
+        "weights": [
+          0.5672545412808049,
+          0.3126380312079687,
+          0.12010742751122643
+        ]
+      },
+      "202404": {
+        "exact_123": true,
+        "last_validation_exit": 20240329,
+        "lower_scores": [
+          0.6396897204668512,
+          -0.18211838595423563,
+          -0.3414591462565171
+        ],
+        "n_dates": 1157,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "residual/0.25/0.06/spread",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 41748,
+        "weights": [
+          0.6232093120735404,
+          0.20833311121542375,
+          0.1684575767110359
+        ]
+      },
+      "202407": {
+        "exact_123": true,
+        "last_validation_exit": 20240628,
+        "lower_scores": [
+          0.02897619659098672,
+          -0.8132944411783054,
+          -0.8348490238732529
+        ],
+        "n_dates": 1157,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "jointquote/slow/quotes",
+          "residual/0.25/0.06/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 44980,
+        "weights": [
+          0.6092466895088424,
+          0.19818397020321069,
+          0.19256934028794698
+        ]
+      },
+      "202410": {
+        "exact_123": true,
+        "last_validation_exit": 20240930,
+        "lower_scores": [
+          -0.5279008916770322,
+          -0.534540954886453,
+          -0.7048539548640791
+        ],
+        "n_dates": 1157,
+        "names": [
+          "liquidation/0.35/0.12/physical/0.8",
+          "jointquote/slow/hybrid",
+          "residual/0.25/0.06/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 48469,
+        "weights": [
+          0.35958084605560653,
+          0.35641137767626146,
+          0.2840077762681319
+        ]
+      },
+      "202501": {
+        "exact_123": true,
+        "last_validation_exit": 20241231,
+        "lower_scores": [
+          -0.10932042538166337,
+          -0.14404551306507735,
+          -0.6412244604212696
+        ],
+        "n_dates": 1155,
+        "names": [
+          "jointquote/slow/quotes",
+          "residual/0.25/0.06/mixed",
+          "joint/slow/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 52005,
+        "weights": [
+          0.40869867659369224,
+          0.3902072606662085,
+          0.2010940627400992
+        ]
+      },
+      "202504": {
+        "exact_123": true,
+        "last_validation_exit": 20250331,
+        "lower_scores": [
+          -0.05526470376641851,
+          -0.29688563007426455,
+          -0.6246895956315084
+        ],
+        "n_dates": 1154,
+        "names": [
+          "jointquote/slow/quotes",
+          "joint/slow/hybrid",
+          "residual/0.25/1.2/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 54873,
+        "weights": [
+          0.4560781821447553,
+          0.3304657462834172,
+          0.2134560715718275
+        ]
+      },
+      "202507": {
+        "exact_123": true,
+        "last_validation_exit": 20250630,
+        "lower_scores": [
+          -0.7430176244370114,
+          -1.3140906756509096,
+          -3.3217490055490035
+        ],
+        "n_dates": 1155,
+        "names": [
+          "residual/0.25/0.06/mixed",
+          "liquidation/0.35/0.12/spread/0.8",
+          "jointquote/slow/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 57285,
+        "weights": [
+          0.6670594458928133,
+          0.31151529285796653,
+          0.0214252612492201
+        ]
+      },
+      "202510": {
+        "exact_123": true,
+        "last_validation_exit": 20250930,
+        "lower_scores": [
+          -0.43570009499827556,
+          -1.0398356888079892,
+          -2.8732221171052594
+        ],
+        "n_dates": 1154,
+        "names": [
+          "residual/0.25/0.06/mixed",
+          "liquidation/0.35/0.12/spread/0.8",
+          "jointquote/slow/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 62106,
+        "weights": [
+          0.6731145675947067,
+          0.30078671460974127,
+          0.02609871779555201
+        ]
+      },
+      "202601": {
+        "exact_123": true,
+        "last_validation_exit": 20251231,
+        "lower_scores": [
+          -0.22442649908205217,
+          -0.94648289617338,
+          -2.277463591064432
+        ],
+        "n_dates": 1153,
+        "names": [
+          "residual/0.25/0.06/mixed",
+          "liquidation/0.35/0.12/spread/0.8",
+          "jointquote/slow/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 67781,
+        "weights": [
+          0.6912837192915088,
+          0.2639628752030529,
+          0.04475340550543827
+        ]
+      },
+      "202604": {
+        "exact_123": true,
+        "last_validation_exit": 20260331,
+        "lower_scores": [
+          -0.15855243741670066,
+          -1.4689096784660278,
+          -1.6148357965195717
+        ],
+        "n_dates": 1153,
+        "names": [
+          "residual/0.25/0.06/mixed",
+          "liquidation/1.6/0.12/spread/0.8",
+          "jointquote/slow/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 72285,
+        "weights": [
+          0.7588811543223327,
+          0.1322510744576814,
+          0.10886777121998588
+        ]
+      },
+      "202607": {
+        "exact_123": true,
+        "last_validation_exit": 20260630,
+        "lower_scores": [
+          0.4042404076664266,
+          -0.7928622429491547,
+          -0.8577355348051586
+        ],
+        "n_dates": 1153,
+        "names": [
+          "residual/0.75/0.06/spread",
+          "jointquote/slow/spread",
+          "liquidation/1.6/0.12/spread/0.8"
+        ],
+        "reserved_used": 0,
+        "trades": 77973,
+        "weights": [
+          0.7201697154963821,
+          0.1459625428124685,
+          0.1338677416911495
+        ]
+      },
+      "202610": {
+        "exact_123": true,
+        "last_validation_exit": 20260930,
+        "lower_scores": [
+          0.0956683608633378,
+          -0.5796697057440688,
+          -1.0380827180507208
+        ],
+        "n_dates": 1152,
+        "names": [
+          "residual/0.75/0.06/spread",
+          "jointquote/physical/quotes",
+          "liquidation/1.6/0.12/spread/0.8"
+        ],
+        "reserved_used": 0,
+        "trades": 85214,
+        "weights": [
+          0.6146552667357231,
+          0.24978756416219763,
+          0.13555716910207916
+        ]
+      }
+    },
+    "2": {
+      "201901": {
+        "exact_123": false,
+        "last_validation_exit": 20181228,
+        "lower_scores": [
+          -4.814172698237439,
+          -5.304358364322757,
+          -5.426938525641921
+        ],
+        "n_dates": 1072,
+        "names": [
+          "liquidation/1.6/0.12/hybrid/0.35",
+          "ensemble/tail/0/physical",
+          "jointquote/unscaled/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 15771,
+        "weights": [
+          0.5097033908029532,
+          0.26513737337335075,
+          0.22515923582369599
+        ]
+      },
+      "201904": {
+        "exact_123": false,
+        "last_validation_exit": 20190329,
+        "lower_scores": [
+          -4.456637073356725,
+          -5.653630282483311,
+          -5.659880446116647
+        ],
+        "n_dates": 1073,
+        "names": [
+          "liquidation/1.6/0.12/hybrid/0.35",
+          "jointquote/physical/quotes",
+          "physics/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 16045,
+        "weights": [
+          0.7123862589332257,
+          0.1444060780471946,
+          0.14320766301957974
+        ]
+      },
+      "201907": {
+        "exact_123": false,
+        "last_validation_exit": 20190628,
+        "lower_scores": [
+          -5.232170122122987,
+          -5.835603852882319,
+          -5.938558173762445
+        ],
+        "n_dates": 1080,
+        "names": [
+          "liquidation/1.6/0.12/quotes/0.35",
+          "physics/hybrid",
+          "jointquote/unscaled/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 16557,
+        "weights": [
+          0.5443118700636927,
+          0.24345790807538023,
+          0.21223022186092702
+        ]
+      },
+      "201910": {
+        "exact_123": false,
+        "last_validation_exit": 20190927,
+        "lower_scores": [
+          -4.751717259054024,
+          -4.857314221344033,
+          -5.563483179608001
+        ],
+        "n_dates": 1079,
+        "names": [
+          "liquidation/1.6/0.12/hybrid/0.35",
+          "physics/hybrid",
+          "jointquote/unscaled/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 16813,
+        "weights": [
+          0.4530086405987248,
+          0.39351345080479105,
+          0.15347790859648425
+        ]
+      },
+      "202001": {
+        "exact_123": false,
+        "last_validation_exit": 20191231,
+        "lower_scores": [
+          -5.427081228530708,
+          -5.604354528563716,
+          -5.995645473654465
+        ],
+        "n_dates": 1077,
+        "names": [
+          "physics/hybrid",
+          "liquidation/1.6/0.12/hybrid/0.35",
+          "jointquote/physical/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 17076,
+        "weights": [
+          0.44285891363869445,
+          0.3496339814161892,
+          0.20750710494511632
+        ]
+      },
+      "202004": {
+        "exact_123": false,
+        "last_validation_exit": 20200331,
+        "lower_scores": [
+          -3.3869629988369874,
+          -3.693964373715122,
+          -3.9114634003015327
+        ],
+        "n_dates": 1078,
+        "names": [
+          "physics/hybrid",
+          "ensemble/tail/0/physical",
+          "liquidation/1.6/0.12/hybrid/0.35"
+        ],
+        "reserved_used": 0,
+        "trades": 17542,
+        "weights": [
+          0.4627470531580165,
+          0.30730643729093055,
+          0.22994650955105297
+        ]
+      },
+      "202007": {
+        "exact_123": false,
+        "last_validation_exit": 20200630,
+        "lower_scores": [
+          -1.9014880214349332,
+          -2.744935518631488,
+          -2.8203635693641878
+        ],
+        "n_dates": 1079,
+        "names": [
+          "physics/hybrid",
+          "jointquote/local/hybrid",
+          "liquidation/1.6/0.12/hybrid/0.35"
+        ],
+        "reserved_used": 0,
+        "trades": 17873,
+        "weights": [
+          0.6178591056067473,
+          0.20067040460792088,
+          0.18147048978533176
+        ]
+      },
+      "202010": {
+        "exact_123": true,
+        "last_validation_exit": 20200930,
+        "lower_scores": [
+          -2.6424030273963193,
+          -3.0539152204154516,
+          -3.269905130060263
+        ],
+        "n_dates": 380,
+        "names": [
+          "guard/physical",
+          "physics/canonical",
+          "liquidation/0.35/0.12/quotes/0.35"
+        ],
+        "reserved_used": 0,
+        "trades": 7510,
+        "weights": [
+          0.49729942963234053,
+          0.28729495183300263,
+          0.2154056185346569
+        ]
+      },
+      "202101": {
+        "exact_123": true,
+        "last_validation_exit": 20201231,
+        "lower_scores": [
+          -2.0868440401432062,
+          -2.523322167443619,
+          -2.6165596704339427
+        ],
+        "n_dates": 437,
+        "names": [
+          "guard/physical",
+          "liquidation/0.35/0.12/quotes/0.35",
+          "physics/canonical"
+        ],
+        "reserved_used": 0,
+        "trades": 8923,
+        "weights": [
+          0.4872656056370114,
+          0.2722820641304276,
+          0.2404523302325611
+        ]
+      },
+      "202104": {
+        "exact_123": true,
+        "last_validation_exit": 20210331,
+        "lower_scores": [
+          -0.740490692929771,
+          -1.332209997010988,
+          -1.348168922016283
+        ],
+        "n_dates": 486,
+        "names": [
+          "guard/physical",
+          "jointquote/local/quotes",
+          "liquidation/0.35/0.12/quotes/0.35"
+        ],
+        "reserved_used": 0,
+        "trades": 10322,
+        "weights": [
+          0.5265735821054512,
+          0.23923157282603888,
+          0.23419484506850982
+        ]
+      },
+      "202107": {
+        "exact_123": true,
+        "last_validation_exit": 20210630,
+        "lower_scores": [
+          -0.3615915513066181,
+          -0.41879236040827494,
+          -0.5840144358394861
+        ],
+        "n_dates": 541,
+        "names": [
+          "joint/physical/quotes",
+          "guard/physical",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 12097,
+        "weights": [
+          0.37454077739232855,
+          0.34703753233748635,
+          0.27842169027018504
+        ]
+      },
+      "202110": {
+        "exact_123": true,
+        "last_validation_exit": 20210930,
+        "lower_scores": [
+          -0.2538710976305607,
+          -0.6765099713403351,
+          -0.7782067335061049
+        ],
+        "n_dates": 599,
+        "names": [
+          "guard/physical",
+          "liquidation/0.35/0.12/physical/0.35",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 14064,
+        "weights": [
+          0.4839736527538837,
+          0.2754791569828482,
+          0.24054719026326818
+        ]
+      },
+      "202201": {
+        "exact_123": true,
+        "last_validation_exit": 20211230,
+        "lower_scores": [
+          -0.2576841898820146,
+          -0.7568845467659014,
+          -0.9295753186616709
+        ],
+        "n_dates": 657,
+        "names": [
+          "guard/physical",
+          "liquidation/0.35/0.12/physical/0.35",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 15960,
+        "weights": [
+          0.5202309313813798,
+          0.26738039262187413,
+          0.21238867599674607
+        ]
+      },
+      "202204": {
+        "exact_123": true,
+        "last_validation_exit": 20220331,
+        "lower_scores": [
+          -0.22279965405030527,
+          -0.44053959316045016,
+          -0.7985942821577195
+        ],
+        "n_dates": 707,
+        "names": [
+          "guard/physical",
+          "liquidation/0.35/0.12/hybrid/0.35",
+          "jointquote/physical/hybrid"
+        ],
+        "reserved_used": 0,
+        "trades": 17620,
+        "weights": [
+          0.45206090703016183,
+          0.33815250840144223,
+          0.20978658456839586
+        ]
+      },
+      "202207": {
+        "exact_123": true,
+        "last_validation_exit": 20220630,
+        "lower_scores": [
+          -0.39202036706141297,
+          -0.5653998083662438,
+          -0.8255532231993241
+        ],
+        "n_dates": 762,
+        "names": [
+          "liquidation/0.35/0.12/quotes/0.35",
+          "guard/physical",
+          "jointquote/physical/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 19353,
+        "weights": [
+          0.4247010920682135,
+          0.33704384316300545,
+          0.23825506476878097
+        ]
+      },
+      "202210": {
+        "exact_123": true,
+        "last_validation_exit": 20220930,
+        "lower_scores": [
+          0.19334008764252625,
+          0.023713676690475166,
+          -0.08045235554541703
+        ],
+        "n_dates": 821,
+        "names": [
+          "liquidation/0.35/0.12/hybrid/0.35",
+          "jointquote/physical/quotes",
+          "guard/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 21042,
+        "weights": [
+          0.4013258157879241,
+          0.3200909127101876,
+          0.27858327150188833
+        ]
+      },
+      "202301": {
+        "exact_123": true,
+        "last_validation_exit": 20221230,
+        "lower_scores": [
+          -0.008264472104879045,
+          -0.41016625758475517,
+          -0.59114108714961
+        ],
+        "n_dates": 879,
+        "names": [
+          "liquidation/0.35/0.75/spread/0.8",
+          "jointquote/physical/spread",
+          "ensemble/recent/1/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 23155,
+        "weights": [
+          0.48902954709514296,
+          0.2861607923494155,
+          0.2248096605554414
+        ]
+      },
+      "202304": {
+        "exact_123": true,
+        "last_validation_exit": 20230331,
+        "lower_scores": [
+          -0.010357697044815706,
+          -0.030867358542765913,
+          -0.44720376461618333
+        ],
+        "n_dates": 927,
+        "names": [
+          "jointquote/physical/spread",
+          "liquidation/0.35/0.75/spread/0.8",
+          "residual/0.75/0.35/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 25421,
+        "weights": [
+          0.3950155013849212,
+          0.3843596845958075,
+          0.22062481401927128
+        ]
+      },
+      "202307": {
+        "exact_123": true,
+        "last_validation_exit": 20230630,
+        "lower_scores": [
+          0.10644393287841655,
+          0.018607351188764498,
+          -0.4546562543704878
+        ],
+        "n_dates": 980,
+        "names": [
+          "liquidation/0.35/0.75/spread/0.8",
+          "jointquote/physical/spread",
+          "residual/0.75/0.35/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 28046,
+        "weights": [
+          0.42323894813197227,
+          0.37646363910899167,
+          0.20029741275903606
+        ]
+      },
+      "202310": {
+        "exact_123": true,
+        "last_validation_exit": 20230928,
+        "lower_scores": [
+          0.026180730944209696,
+          -0.007320135510251685,
+          -0.34797241920233224
+        ],
+        "n_dates": 1037,
+        "names": [
+          "liquidation/0.35/0.75/spread/0.8",
+          "jointquote/physical/spread",
+          "residual/0.75/0.35/mixed"
+        ],
+        "reserved_used": 0,
+        "trades": 31120,
+        "weights": [
+          0.3900869548394831,
+          0.373046043654734,
+          0.23686700150578294
+        ]
+      },
+      "202401": {
+        "exact_123": true,
+        "last_validation_exit": 20231229,
+        "lower_scores": [
+          0.009841607813057485,
+          -0.02834902223635183,
+          -0.3497699601735079
+        ],
+        "n_dates": 1094,
+        "names": [
+          "jointquote/physical/spread",
+          "liquidation/0.35/0.75/spread/0.8",
+          "guard/unscaled"
+        ],
+        "reserved_used": 0,
+        "trades": 34087,
+        "weights": [
+          0.38918715928684405,
+          0.3698655336878616,
+          0.24094730702529443
+        ]
+      },
+      "202404": {
+        "exact_123": true,
+        "last_validation_exit": 20240329,
+        "lower_scores": [
+          0.21396468267461843,
+          0.07446419702335706,
+          -0.31615153902258375
+        ],
+        "n_dates": 1096,
+        "names": [
+          "jointquote/physical/spread",
+          "liquidation/0.35/0.75/spread/0.8",
+          "guard/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 36074,
+        "weights": [
+          0.4303884606920986,
+          0.35733994310736855,
+          0.2122715962005329
+        ]
+      },
+      "202407": {
+        "exact_123": true,
+        "last_validation_exit": 20240628,
+        "lower_scores": [
+          0.05850682069903598,
+          -0.0792319141199023,
+          -0.6359124395169424
+        ],
+        "n_dates": 1096,
+        "names": [
+          "liquidation/0.35/0.75/spread/0.8",
+          "jointquote/physical/spread",
+          "ensemble/recent/0/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 38895,
+        "weights": [
+          0.4487517843738867,
+          0.3734627508787857,
+          0.17778546474732768
+        ]
+      },
+      "202410": {
+        "exact_123": true,
+        "last_validation_exit": 20240930,
+        "lower_scores": [
+          0.05023966807302835,
+          -0.34731143939144693,
+          -0.5442544669679505
+        ],
+        "n_dates": 1095,
+        "names": [
+          "jointquote/physical/quotes",
+          "joint/physical/quotes",
+          "ensemble/recent/1/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 41919,
+        "weights": [
+          0.4899068038564015,
+          0.2883419301930375,
+          0.22175126595056083
+        ]
+      },
+      "202501": {
+        "exact_123": true,
+        "last_validation_exit": 20241231,
+        "lower_scores": [
+          0.4232456900345393,
+          0.24737555626799185,
+          -0.012167096586292447
+        ],
+        "n_dates": 1093,
+        "names": [
+          "jointquote/physical/quotes",
+          "joint/physical/quotes",
+          "guard/physical"
+        ],
+        "reserved_used": 0,
+        "trades": 44945,
+        "weights": [
+          0.42543023539779407,
+          0.33650313440611207,
+          0.23806663019609398
+        ]
+      },
+      "202504": {
+        "exact_123": true,
+        "last_validation_exit": 20250331,
+        "lower_scores": [
+          -0.27501059506056436,
+          -0.47768001889216793,
+          -0.8007691505119532
+        ],
+        "n_dates": 1092,
+        "names": [
+          "liquidation/0.35/0.12/hybrid/0.8",
+          "jointquote/physical/quotes",
+          "physics/quotes"
+        ],
+        "reserved_used": 0,
+        "trades": 47394,
+        "weights": [
+          0.44261685480520624,
+          0.33780831181494037,
+          0.2195748333798534
+        ]
+      },
+      "202507": {
+        "exact_123": true,
+        "last_validation_exit": 20250630,
+        "lower_scores": [
+          0.954652463403471,
+          0.8534593703893265,
+          0.5107631738052975
+        ],
+        "n_dates": 1092,
+        "names": [
+          "jointquote/local/quotes",
+          "joint/local/quotes",
+          "guard/local"
+        ],
+        "reserved_used": 0,
+        "trades": 49486,
+        "weights": [
+          0.4120171195209917,
+          0.36001322853399825,
+          0.22796965194500998
+        ]
+      },
+      "202510": {
+        "exact_123": true,
+        "last_validation_exit": 20250930,
+        "lower_scores": [
+          1.28469863175812,
+          1.190243932730786,
+          0.9205479531370993
+        ],
+        "n_dates": 1091,
+        "names": [
+          "joint/local/quotes",
+          "jointquote/local/quotes",
+          "guard/local"
+        ],
+        "reserved_used": 0,
+        "trades": 53681,
+        "weights": [
+          0.40047472999429085,
+          0.3530857939203408,
+          0.24643947608536834
+        ]
+      },
+      "202601": {
+        "exact_123": true,
+        "last_validation_exit": 20251231,
+        "lower_scores": [
+          1.1615710334260068,
+          1.1069395749866722,
+          0.8823866326993266
+        ],
+        "n_dates": 1090,
+        "names": [
+          "jointquote/local/physical",
+          "joint/local/physical",
+          "guard/local"
+        ],
+        "reserved_used": 0,
+        "trades": 58369,
+        "weights": [
+          0.38183495885204427,
+          0.35501020153206786,
+          0.2631548396158879
+        ]
+      },
+      "202604": {
+        "exact_123": true,
+        "last_validation_exit": 20260331,
+        "lower_scores": [
+          0.2878642928446232,
+          0.17917538381725998,
+          -0.16674454188350582
+        ],
+        "n_dates": 1090,
+        "names": [
+          "residual/0.75/1.2/mixed",
+          "jointquote/nocostslope/spread",
+          "joint/local/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 62058,
+        "weights": [
+          0.4148444238722058,
+          0.35887890598018396,
+          0.22627667014761021
+        ]
+      },
+      "202607": {
+        "exact_123": true,
+        "last_validation_exit": 20260630,
+        "lower_scores": [
+          0.7581006512380861,
+          0.5281470092623676,
+          0.5055914221356735
+        ],
+        "n_dates": 1090,
+        "names": [
+          "jointquote/nocostslope/spread",
+          "residual/0.75/0.06/mixed",
+          "joint/nocostslope/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 66201,
+        "weights": [
+          0.40815003664449473,
+          0.3003744874570679,
+          0.29147547589843736
+        ]
+      },
+      "202610": {
+        "exact_123": true,
+        "last_validation_exit": 20260930,
+        "lower_scores": [
+          0.6978380904215064,
+          0.42014029637647254,
+          0.25716370579715664
+        ],
+        "n_dates": 1089,
+        "names": [
+          "residual/0.75/0.06/mixed",
+          "jointquote/physical/spread",
+          "joint/physical/spread"
+        ],
+        "reserved_used": 0,
+        "trades": 71921,
+        "weights": [
+          0.44519029912686414,
+          0.3074271362393132,
+          0.24738256463382277
+        ]
+      }
+    }
+  },
+  "source_hashes": {
+    "candidates": "ed0ba7cd1d4b87c7820d2a909d8e3dec101eb3e932869d9b28d2f79283f3b9b9",
+    "dev_bart": "ff54a2f556952d343e41d95ccfdb9497e90eabf952ee3c00bca5a70a2369e548",
+    "joint": "746bc86429e34501e5474db9a371dd42aa2e7f37568607932195486b5017e4ba",
+    "liquidation": "aed930ce77d37a63c3b2bfe377966a19bc6aa7c65aa20c097ec9a3c912c23797",
+    "panel": "fc005bd6d063d2457540ea2273e2b533a12120f1296017c8e89640d7564278d3",
+    "quotes": "d4e3bfff8fa2744af740f671ec504a5b0b29f3b4fe173d7f8651a734aba24ab3",
+    "residual": "2074fd2a61098a53a701d335ef7d7837339ed94a686b6936d815dcc5961a202c",
+    "selection": "faad6892c1fe392a4a71c688bff0dffe5dd8f75a005b2d3f94a73c450b51d5c2",
+    "stack": "db89cd66b348bc34809073cb37f79c56c5c0dbf9f57ef4fc85d87a9cd18c9fb3"
+  },
+  "thresholds": [
+    1.0,
+    2.0
+  ],
+  "version": "0.10.0"
+}

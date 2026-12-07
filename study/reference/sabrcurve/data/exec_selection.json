@@ -1,0 +1,6649 @@
+{
+  "candidates": [
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0229641547841803,
+        0.9462557551950481,
+        0.9822819786118839
+      ],
+      "objective": 1.005355568419966
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0546188202823006,
+        0.9407498682190031,
+        0.9697020310585494
+      ],
+      "objective": 1.0248009590892435
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0468257259584242,
+        0.9521693318808226,
+        0.954121584709157
+      ],
+      "objective": 1.018721645659394
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0618700321465495,
+        0.9514722494178511,
+        0.9463456696824457
+      ],
+      "objective": 1.0279817103676292
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0043693796570932,
+        0.9311097904714906,
+        0.9795865845648789
+      ],
+      "objective": 0.9896630220154208
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0212375287527387,
+        0.9321653977763588,
+        0.9676131533359207
+      ],
+      "objective": 0.9998330527937591
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.018647059452903,
+        0.9476826483922909,
+        0.956401244115678
+      ],
+      "objective": 0.9986655254932274
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0346556177026698,
+        0.9431163291465327,
+        0.9517950544698063
+      ],
+      "objective": 1.0084956399343197
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0369094660504596,
+        0.942708829866789,
+        0.9749565959705465
+      ],
+      "objective": 1.013486440110922
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0778980454917315,
+        0.9367624510884509,
+        0.9644168753030771
+      ],
+      "objective": 1.0397055308029413
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0507846741374316,
+        0.9540644207564821,
+        0.9441041668027836
+      ],
+      "objective": 1.0202745600300922
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0704393798169283,
+        0.9604897443689776,
+        0.9361431941138958
+      ],
+      "objective": 1.0338025066442809
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0022244883762166,
+        0.9290097268447701,
+        0.9736854445493481
+      ],
+      "objective": 0.9869614175724695
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0227449778524227,
+        0.9290216297813518,
+        0.9620622174835072
+      ],
+      "objective": 0.9995840615864248
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0146482463688102,
+        0.9480496699214306,
+        0.9485549068231058
+      ],
+      "objective": 0.9947444589698478
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0330375242815693,
+        0.9481385802249865,
+        0.9441765539999739
+      ],
+      "objective": 1.0069735371308426
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0517001123238963,
+        0.9798014633190151,
+        0.9324324478249434
+      ],
+      "objective": 1.023025165298321
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.1079293864713224,
+        0.973485192762842,
+        0.9295683293466225
+      ],
+      "objective": 1.0610085988463454
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0343598828214884,
+        0.9953951972908975,
+        0.9204622609309394
+      ],
+      "objective": 1.0114305367083176
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0842224184981057,
+        1.0008118972421378,
+        0.9096700931080329
+      ],
+      "objective": 1.0455279915011997
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0309384345291048,
+        0.9709180588678837,
+        0.9243827981248577
+      ],
+      "objective": 1.0059520327192848
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0571196870860522,
+        0.9701279834665675,
+        0.9258035068357614
+      ],
+      "objective": 1.024373504505586
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0318251481505747,
+        0.9777530946859724,
+        0.9133752352998005
+      ],
+      "objective": 1.0059468532032683
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0484296478080242,
+        0.9822378264311177,
+        0.9089156407714003
+      ],
+      "objective": 1.0175737735459947
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0233060331441033,
+        0.8804721726479906,
+        0.9961392404232642
+      ],
+      "objective": 0.9978059351615607
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0721531968611748,
+        0.8732418303470338,
+        0.9543315333242801
+      ],
+      "objective": 1.0246432423535197
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.020985017065229,
+        0.901979510882589,
+        0.9517188919578785
+      ],
+      "objective": 0.9927442723717306
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.052535468717715,
+        0.9030473309413516,
+        0.9295278255022783
+      ],
+      "objective": 1.0116611015689452
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9961427158140114,
+        0.8766794177877832,
+        0.9656763480032754
+      ],
+      "objective": 0.9736532659384667
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.9959664620810869,
+        0.8747163861185503,
+        0.9457006007731614
+      ],
+      "objective": 0.9702390714905176
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0058196391152534,
+        0.9001827654440312,
+        0.940263351353787
+      ],
+      "objective": 0.9801406649003501
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.002258162060055,
+        0.9003235068468041,
+        0.9314010160570166
+      ],
+      "objective": 0.9763393918776118
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0040269471416423,
+        0.8891136080032751,
+        0.991260155953707
+      ],
+      "objective": 0.9848749275926969
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0574803227662302,
+        0.8795618320960789,
+        0.948512316575112
+      ],
+      "objective": 1.0144473482370397
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0131790404697811,
+        0.9106936677212482,
+        0.9526230199490962
+      ],
+      "objective": 0.9887228314793985
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.05434752513048,
+        0.9055895123945119,
+        0.9254563552211152
+      ],
+      "objective": 1.0127001477336801
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9777213505744675,
+        0.8887859490406521,
+        0.9557775005319512
+      ],
+      "objective": 0.9610894628380178
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.980285457689422,
+        0.8871794791865694,
+        0.933769790381889
+      ],
+      "objective": 0.9593422108178642
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0011525611460135,
+        0.9158233634517551,
+        0.9323642863896104
+      ],
+      "objective": 0.9780349402784143
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.9941531829944237,
+        0.9092853459101448,
+        0.9195483081563433
+      ],
+      "objective": 0.9702322762060698
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0265202957312118,
+        0.8807433011508476,
+        0.9923600593093571
+      ],
+      "objective": 0.9995297110808791
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.083799641218219,
+        0.873000353592805,
+        0.9534403953445271
+      ],
+      "objective": 1.032625861193353
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0235263645254904,
+        0.902995543402612,
+        0.9516902217401879
+      ],
+      "objective": 0.9946713199392633
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0537307564848246,
+        0.9041572472591439,
+        0.9291476882252203
+      ],
+      "objective": 1.0126072698620319
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9985949729611818,
+        0.8766953356470576,
+        0.9648652127196437
+      ],
+      "objective": 0.9752505633278326
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.9993487945973969,
+        0.8748145697678533,
+        0.9459851530210149
+      ],
+      "objective": 0.972664114636508
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0087868432594718,
+        0.8996983990025123,
+        0.9405163653478873
+      ],
+      "objective": 0.9821830049341902
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0058716115574124,
+        0.900174278188463,
+        0.9313355057831526
+      ],
+      "objective": 0.9788365956859311
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0170198998659878,
+        0.8817032290204841,
+        1.0004004586305038
+      ],
+      "objective": 0.9942294830538398
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.072113889805401,
+        0.8709820671592956,
+        0.9546618736822017
+      ],
+      "objective": 1.0243263139900054
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0282213832718232,
+        0.9008711042811017,
+        0.9640034367551052
+      ],
+      "objective": 0.9994861494457072
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0594692798441716,
+        0.9048157062188821,
+        0.9387383224548714
+      ],
+      "objective": 1.018161600191983
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9890409131440474,
+        0.8744334430116798,
+        0.9658461526290698
+      ],
+      "objective": 0.9683705785469456
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.9932530652909437,
+        0.8738484166851449,
+        0.945653095588455
+      ],
+      "objective": 0.9682023725447007
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0116018669053328,
+        0.9051965526017026,
+        0.9436741947190932
+      ],
+      "objective": 0.9854519189318524
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0008181800821976,
+        0.8953498182898495,
+        0.9352782840329198
+      ],
+      "objective": 0.9751669414059538
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9981173898108278,
+        0.9874983555138769,
+        0.9036695867272618
+      ],
+      "objective": 0.9823573642037502
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0429523130644798,
+        0.9655071223184004,
+        0.8938543804049068
+      ],
+      "objective": 1.008970844553632
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9975428395374915,
+        0.9894175681079269,
+        0.8981131142956427
+      ],
+      "objective": 0.9814095900367796
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.013785976442844,
+        0.9774424191966176,
+        0.8733845699973225
+      ],
+      "objective": 0.9872742318890819
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9895540055065996,
+        0.969214876998018,
+        0.8964556708231721
+      ],
+      "objective": 0.9725383860277983
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0133810788886848,
+        0.9598172025412859,
+        0.8940957114857357
+      ],
+      "objective": 0.9874536923261327
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9918504515757675,
+        0.9631869501671859,
+        0.8844519820865712
+      ],
+      "objective": 0.9714411559411008
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0051817177940574,
+        0.9641849764484552,
+        0.8753800295578408
+      ],
+      "objective": 0.9795619533567848
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0333667190873421,
+        0.931342307896304,
+        0.9417268683975496
+      ],
+      "objective": 1.0043170798052174
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.1049820209160188,
+        0.9163999951144307,
+        0.9161736050305206
+      ],
+      "objective": 1.048373454662956
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0141702774726695,
+        0.9279278328219314,
+        0.9132797360698964
+      ],
+      "objective": 0.9861003295646429
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0541535416620644,
+        0.9365698651936626,
+        0.8903737976308802
+      ],
+      "objective": 1.0119490285871267
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0036867159759497,
+        0.9299390713564646,
+        0.9038586314510997
+      ],
+      "objective": 0.9776503566042996
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.008634059239342,
+        0.9298847628273881,
+        0.8967067644677138
+      ],
+      "objective": 0.9800325705618047
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.008592492493787,
+        0.9333110961682864,
+        0.8865768971146075
+      ],
+      "objective": 0.978997943738085
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0002571469478554,
+        0.9389852710792175,
+        0.8778026460867085
+      ],
+      "objective": 0.9726981904383877
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0153547574225024,
+        0.8962950166905237,
+        0.9904826450685944
+      ],
+      "objective": 0.9937649794596195
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.05916363747319,
+        0.8823198277659327,
+        0.9486127571847341
+      ],
+      "objective": 1.016054433973833
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.014286489934939,
+        0.9193830828142048,
+        0.946468881104479
+      ],
+      "objective": 0.98987833754226
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0400036993781578,
+        0.9199829573044391,
+        0.924749542822657
+      ],
+      "objective": 1.0047124645837748
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.9927504078788546,
+        0.8985599333298337,
+        0.9736038419522413
+      ],
+      "objective": 0.9757498518075096
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.993135688152242,
+        0.8978520355592692,
+        0.9526164353883964
+      ],
+      "objective": 0.9727652523487191
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0113204750739861,
+        0.9270211031614513,
+        0.9460835471373192
+      ],
+      "objective": 0.9888900300966059
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0046480690540889,
+        0.9302902697614432,
+        0.9364914694702884
+      ],
+      "objective": 0.9832709092226221
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0417756196317058,
+        0.9469013167334814,
+        0.9507646763215564
+      ],
+      "objective": 1.0138928327004497
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.1035390517603594,
+        0.9241003002485759,
+        0.9235581625094847
+      ],
+      "objective": 1.0496261056459608
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0207450544990884,
+        0.9478292901512201,
+        0.9095608648725388
+      ],
+      "objective": 0.9931300614029258
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.051416311903165,
+        0.957690345775271,
+        0.900584346708657
+      ],
+      "objective": 1.0147326222048048
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0241791596928256,
+        0.9380830062768626,
+        0.9337548716084626
+      ],
+      "objective": 0.9977010934677768
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0281218032435961,
+        0.9373026322178573,
+        0.9208041262605293
+      ],
+      "objective": 0.9984012760422754
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        1.0208528717197478,
+        0.9454757022752478,
+        0.9114137836174511
+      ],
+      "objective": 0.9931304330877284
+    },
+    {
+      "rule": {
+        "choice": 0,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        1.0155648462204683,
+        0.9574014406984104,
+        0.8997334992074132
+      ],
+      "objective": 0.9894656333402014
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7330273792660283,
+        0.5603460616284348,
+        0.6807314005494577
+      ],
+      "objective": 0.6992807848129038
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.708394316938153,
+        0.5583593914336696,
+        0.658289362751892
+      ],
+      "objective": 0.6783733349845413
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7342911181591988,
+        0.5754420395776615,
+        0.6522703993625965
+      ],
+      "objective": 0.6981606485524778
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.704169493886012,
+        0.5733318343607485,
+        0.6616114201667682
+      ],
+      "objective": 0.6781601338993359
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6865644918151246,
+        0.5551510436547832,
+        0.6782143665195043
+      ],
+      "objective": 0.6655999557967303
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6809382502409581,
+        0.5607352358500378,
+        0.6660616295285194
+      ],
+      "objective": 0.6606763049754543
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6900891749969836,
+        0.5667774530200874,
+        0.6444568314372306
+      ],
+      "objective": 0.6647475651664863
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6825906909892763,
+        0.5705767822632049,
+        0.6567778080102972
+      ],
+      "objective": 0.6619166722335188
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7199751940421906,
+        0.562763981094455,
+        0.6873140332013502
+      ],
+      "objective": 0.6914943379739042
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6930366547829832,
+        0.5582240383604246,
+        0.6599266846839877
+      ],
+      "objective": 0.6678482668047501
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7086256659639857,
+        0.5685069818782346,
+        0.6510346466902046
+      ],
+      "objective": 0.678969210460056
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6823582898571119,
+        0.5680636459432343,
+        0.6587420794756905
+      ],
+      "objective": 0.6616716617128171
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6701794494719615,
+        0.556849457236166,
+        0.6854946949389328
+      ],
+      "objective": 0.663900622463472
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6649057484234036,
+        0.5590449973273975,
+        0.6689066340389146
+      ],
+      "objective": 0.6518272556898603
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6695091889639765,
+        0.5632981872766084,
+        0.6463992180246118
+      ],
+      "objective": 0.6501110430699666
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6640437179849396,
+        0.5666587285453143,
+        0.6554497545993364
+      ],
+      "objective": 0.6481468750611554
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7000024824500977,
+        0.5694821074966118,
+        0.6829533941791501
+      ],
+      "objective": 0.6778670629664327
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6820913168321318,
+        0.5676342692980627,
+        0.670555389800834
+      ],
+      "objective": 0.6631923706473268
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6926673419750912,
+        0.5696889727926424,
+        0.6343698648322358
+      ],
+      "objective": 0.6654759650262956
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6746852380565813,
+        0.5710674504988348,
+        0.6396737540608439
+      ],
+      "objective": 0.6538908473235587
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6621552704947633,
+        0.5638053808286644,
+        0.6702230845868133
+      ],
+      "objective": 0.6530502569092835
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.658811803895935,
+        0.5638325010836931,
+        0.6652615057577816
+      ],
+      "objective": 0.6490796997773913
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.662786640923735,
+        0.5621852268574857,
+        0.6378146808679883
+      ],
+      "objective": 0.6439506348054356
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6580588801774758,
+        0.5642357709881171,
+        0.6433702360914186
+      ],
+      "objective": 0.6417821171861635
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7291545724883435,
+        0.5647452827528687,
+        0.6854132422138826
+      ],
+      "objective": 0.6979319794868531
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6968366404728495,
+        0.5571718988941524,
+        0.6554624058276809
+      ],
+      "objective": 0.6696807940392697
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7151501208362272,
+        0.5778335238571539,
+        0.6000059700467668
+      ],
+      "objective": 0.6772810086709472
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6907115175485086,
+        0.5762252614866789,
+        0.6173271138242497
+      ],
+      "objective": 0.6625309185805952
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6747914102727223,
+        0.5537630159882269,
+        0.6781330039998865
+      ],
+      "objective": 0.658976266739063
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6608643097112283,
+        0.5572904232601806,
+        0.6664140814701824
+      ],
+      "objective": 0.6492130669748392
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6741288635568161,
+        0.5646871384275615,
+        0.6247962251302008
+      ],
+      "objective": 0.6503127090234356
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6615463035744727,
+        0.5681683391520178,
+        0.6401580338311978
+      ],
+      "objective": 0.6443313684496133
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7208108203859853,
+        0.57387889826652,
+        0.6842508485077862
+      ],
+      "objective": 0.6932870362863357
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6939738818001808,
+        0.5623102454209057,
+        0.6509940162854709
+      ],
+      "objective": 0.6677773565160832
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.709724600580515,
+        0.5751917184454735,
+        0.6146916348215883
+      ],
+      "objective": 0.6752897233964199
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6862198905810052,
+        0.5755714117909678,
+        0.6145826227302782
+      ],
+      "objective": 0.6588770285848906
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6734445830953413,
+        0.5630869803114783,
+        0.6741583537719882
+      ],
+      "objective": 0.6573905821514148
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6613924923908184,
+        0.5613175144710278,
+        0.6576605814761128
+      ],
+      "objective": 0.645821459065644
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6748220090741025,
+        0.5668204878844189,
+        0.6230969940184187
+      ],
+      "objective": 0.6508630286372974
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6639390140977577,
+        0.569172608245721,
+        0.6344168014409577
+      ],
+      "objective": 0.6452957213214322
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7345882498507434,
+        0.5622212156520855,
+        0.686504080499387
+      ],
+      "objective": 0.7015205693182412
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6975192859708831,
+        0.5565860278346689,
+        0.6539403216865627
+      ],
+      "objective": 0.6698424526078028
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7207451053165966,
+        0.577871638492198,
+        0.6130674767959793
+      ],
+      "objective": 0.6831624410148442
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6903487326086986,
+        0.5727165379993001,
+        0.6163427718596836
+      ],
+      "objective": 0.6616030093049365
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6740316789801757,
+        0.553318650968066,
+        0.6744894189569053
+      ],
+      "objective": 0.6562451427620699
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6610343870049713,
+        0.5565028412966405,
+        0.6640339029331209
+      ],
+      "objective": 0.6474543162984265
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6729120082778207,
+        0.5627717388102171,
+        0.6245533230112706
+      ],
+      "objective": 0.6491371650676978
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6611453111635122,
+        0.5650362879294141,
+        0.6396992755692189
+      ],
+      "objective": 0.6435120523392535
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.741845700582739,
+        0.5737275510268246,
+        0.6766099491433322
+      ],
+      "objective": 0.7068426154334408
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.708470160347851,
+        0.5623842738751571,
+        0.6509344480220882
+      ],
+      "objective": 0.6779269205280826
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7186293054060751,
+        0.5836890615569378,
+        0.6198127645129832
+      ],
+      "objective": 0.6835657876947407
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6954339840655612,
+        0.5802437325463765,
+        0.6131173322128511
+      ],
+      "objective": 0.6658079485597771
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6744146708185296,
+        0.5578877494440292,
+        0.669700043459575
+      ],
+      "objective": 0.6562284385085113
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.662573545556523,
+        0.5582118309837703,
+        0.6581055943843874
+      ],
+      "objective": 0.6462490956947898
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.672328214168556,
+        0.5666529224634064,
+        0.6198082457395065
+      ],
+      "objective": 0.6485989251484263
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6626071170497949,
+        0.5695930524534318,
+        0.6346536282363356
+      ],
+      "objective": 0.6444619840383217
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6993014463911963,
+        0.58414624869186,
+        0.6692092519077412
+      ],
+      "objective": 0.6775143375637775
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6811430716015081,
+        0.5780766158130792,
+        0.6526393243297274
+      ],
+      "objective": 0.6614075411424767
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6967442645910326,
+        0.5803906141461437,
+        0.6248872979449079
+      ],
+      "objective": 0.6685126720273805
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6773417451463272,
+        0.5790444824806512,
+        0.6298997481514332
+      ],
+      "objective": 0.6554808561972418
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6639062341858728,
+        0.5779383072423707,
+        0.6524368178848259
+      ],
+      "objective": 0.6492906326991905
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.662692305856062,
+        0.5754061980715262,
+        0.6479603361079875
+      ],
+      "objective": 0.6473895942261705
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6686229103794624,
+        0.5731808278464617,
+        0.6258970142740775
+      ],
+      "objective": 0.6478977135837045
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6650975166416485,
+        0.57280187790527,
+        0.6307357014409872
+      ],
+      "objective": 0.6460988985510927
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7220662710784079,
+        0.5818423607432605,
+        0.674448343027309
+      ],
+      "objective": 0.693889995320471
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6908766464824609,
+        0.5735348222032671,
+        0.6534261493989975
+      ],
+      "objective": 0.6676577982780624
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7116747750417436,
+        0.5693414980291402,
+        0.603089913725052
+      ],
+      "objective": 0.6740370542923494
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6799028315526697,
+        0.5684515135749711,
+        0.6129183684165327
+      ],
+      "objective": 0.6531374643855945
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6724079464360767,
+        0.5741626418011067,
+        0.6516121732895667
+      ],
+      "objective": 0.6545517847688547
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.663323693987489,
+        0.5679172097344991,
+        0.6482397768332167
+      ],
+      "objective": 0.6467501337763997
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6719814419619187,
+        0.561023125352055,
+        0.6186412069731756
+      ],
+      "objective": 0.6473366592221277
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6596116178670846,
+        0.5632603560071949,
+        0.6233440744597398
+      ],
+      "objective": 0.6397187970769994
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7154293463459034,
+        0.5678457838316652,
+        0.6882694881788911
+      ],
+      "objective": 0.6892178332437158
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6897748321999815,
+        0.5616993692041384,
+        0.6579651052498298
+      ],
+      "objective": 0.6657920537080823
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7022501510985407,
+        0.5726239763873128,
+        0.6242437853385265
+      ],
+      "objective": 0.6711052700278545
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6830507836739036,
+        0.5773288532763582,
+        0.6326348489123181
+      ],
+      "objective": 0.659630103900034
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6753832585699013,
+        0.5570817923766569,
+        0.6814630642991198
+      ],
+      "objective": 0.6618939026513677
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6621995977837097,
+        0.5589533345602071,
+        0.6667322872071796
+      ],
+      "objective": 0.6498855408966132
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6735452706166293,
+        0.5633344518643749,
+        0.6296817745938654
+      ],
+      "objective": 0.6504341234003765
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6636383658603469,
+        0.568480577801204,
+        0.6397528564095075
+      ],
+      "objective": 0.6457818712338496
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7010690547184074,
+        0.5756831563823299,
+        0.6880815664072268
+      ],
+      "objective": 0.6803130467213188
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6793772524734739,
+        0.571996396645922,
+        0.6671322283614085
+      ],
+      "objective": 0.6614333704825313
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.693880566446593,
+        0.5694634027104349,
+        0.606356556167485
+      ],
+      "objective": 0.6620893903443031
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6714878000933918,
+        0.5682085299899305,
+        0.6143994447721082
+      ],
+      "objective": 0.6474326562796802
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6738582715873966,
+        0.5683762069526851,
+        0.6669069569380467
+      ],
+      "objective": 0.6569932646947874
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.660560773128935,
+        0.5654241540873887,
+        0.6625429954171026
+      ],
+      "objective": 0.6476778358744204
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6710560232702657,
+        0.5604005912889071,
+        0.6226239900573026
+      ],
+      "objective": 0.6471929034911175
+    },
+    {
+      "rule": {
+        "choice": 1,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6586536958392935,
+        0.5630941958486181,
+        0.6281109632604297
+      ],
+      "objective": 0.6397383609538627
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.71852926796002,
+        0.6157631693146823,
+        0.6237131213329362
+      ],
+      "objective": 0.6888919311691568
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6898852953122588,
+        0.6135654372598676,
+        0.610294335525164
+      ],
+      "objective": 0.6664986726363359
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.71432559501112,
+        0.6183480228901078,
+        0.6203253996669024
+      ],
+      "objective": 0.6858289298913356
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.695598257311496,
+        0.6080440139608504,
+        0.6237586732741167
+      ],
+      "objective": 0.6716891832032923
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6795365018985113,
+        0.5960138929430345,
+        0.622869265149236
+      ],
+      "objective": 0.6585080250427986
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6768062089608343,
+        0.5980866778100716,
+        0.6163733221790392
+      ],
+      "objective": 0.6559333462709507
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6851051180989086,
+        0.5939136868883902,
+        0.6145010230912664
+      ],
+      "objective": 0.6608357891661846
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6825092247453051,
+        0.5954376925781608,
+        0.6208215621988212
+      ],
+      "objective": 0.6601953455382609
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6908183311269893,
+        0.608743788112945,
+        0.6320862797786106
+      ],
+      "objective": 0.669697341972626
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6657960588849648,
+        0.6043005740003102,
+        0.6116152563731933
+      ],
+      "objective": 0.6484446157755009
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6807200278249267,
+        0.6096657304864915,
+        0.6213840280751736
+      ],
+      "objective": 0.6611614832616985
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6682461190041074,
+        0.5987924384443096,
+        0.6296839980868733
+      ],
+      "objective": 0.6520437487825526
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6630255157713684,
+        0.5904491309765901,
+        0.6247717601638569
+      ],
+      "objective": 0.646400994711025
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6596953764315063,
+        0.5877753258026545,
+        0.6164757805936364
+      ],
+      "objective": 0.642424429461498
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6640992246283478,
+        0.5855720939942437,
+        0.6174479724359382
+      ],
+      "objective": 0.6453224672043708
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6624073688618142,
+        0.5857057245607243,
+        0.6224112764780177
+      ],
+      "objective": 0.6449027083590813
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7072578456189994,
+        0.6203436984092658,
+        0.631316683161099
+      ],
+      "objective": 0.6828295491688543
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6762198274712536,
+        0.5970166573904453,
+        0.606712952052362
+      ],
+      "objective": 0.6539133206462986
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6921389814775878,
+        0.5844584518650519,
+        0.5913280709629033
+      ],
+      "objective": 0.6608652654585048
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6737092661987587,
+        0.5859988254885009,
+        0.5946410428917014
+      ],
+      "objective": 0.6486924665961615
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6593561941527079,
+        0.5737339200732782,
+        0.6161543848353636
+      ],
+      "objective": 0.6400325816431918
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6576433895543372,
+        0.5688435658554543,
+        0.6069489406778361
+      ],
+      "objective": 0.6367192486680296
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6583249445393567,
+        0.564770512691333,
+        0.592303884470036
+      ],
+      "objective": 0.6343886207517551
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.658268761191816,
+        0.5672016342361184,
+        0.5938770441735677
+      ],
+      "objective": 0.6349499345957241
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7139064415849221,
+        0.6219396462907891,
+        0.6360757224342514
+      ],
+      "objective": 0.6884368144182016
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6714567158040129,
+        0.6072816561030067,
+        0.6130522181824218
+      ],
+      "objective": 0.6530697822056233
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7033792904817299,
+        0.6241624848317936,
+        0.5713213886717422
+      ],
+      "objective": 0.6716880843627413
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6708017643813114,
+        0.6196215313792208,
+        0.5845142733301042
+      ],
+      "objective": 0.6501816057733169
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6491057009663476,
+        0.5930097202495066,
+        0.6337528134734816
+      ],
+      "objective": 0.6383883707348916
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6426834572431354,
+        0.5901426761912192,
+        0.6229559779364799
+      ],
+      "objective": 0.6318432181893496
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6533173949677195,
+        0.5946033623644431,
+        0.5875541013565023
+      ],
+      "objective": 0.6346457960355454
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6477784845899636,
+        0.5943809556732502,
+        0.5923628668663223
+      ],
+      "objective": 0.6314565125939104
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7123181491070606,
+        0.6214576785935897,
+        0.6404601259639175
+      ],
+      "objective": 0.6879103750585686
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.670222199556275,
+        0.6002108701194621,
+        0.6108182450642075
+      ],
+      "objective": 0.650809906966943
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7001372340435155,
+        0.6160003712673237,
+        0.5716598651008962
+      ],
+      "objective": 0.6682450992856939
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6663747197941506,
+        0.6130099811698997,
+        0.5826487613863389
+      ],
+      "objective": 0.6458111152393413
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6480952395786802,
+        0.5892502650295075,
+        0.634402816363596
+      ],
+      "objective": 0.6372146299140418
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6425097561843544,
+        0.5843407219347402,
+        0.616780103249604
+      ],
+      "objective": 0.6299249531066997
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6539738709213013,
+        0.5898233687790138,
+        0.585959871505896
+      ],
+      "objective": 0.6341491956876474
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6478044457317144,
+        0.5889392421141925,
+        0.5889931730163375
+      ],
+      "objective": 0.6301529742817795
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7132221633927114,
+        0.6196571822543374,
+        0.6360623045956638
+      ],
+      "objective": 0.6876134374023981
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6641398445533339,
+        0.6091156274955903,
+        0.6105247327151159
+      ],
+      "objective": 0.6478439452189397
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.701264953476705,
+        0.6224807821934627,
+        0.5712684705623821
+      ],
+      "objective": 0.6699478553470704
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6674115776840442,
+        0.6171716079834767,
+        0.5843363445925935
+      ],
+      "objective": 0.6474142972652416
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6494108227533194,
+        0.590538463464069,
+        0.6355860693606681
+      ],
+      "objective": 0.6385062558510342
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6424575859859207,
+        0.5871430540981,
+        0.6209845082866404
+      ],
+      "objective": 0.6309394445478557
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6532292211483876,
+        0.5891433799760736,
+        0.5883796341863071
+      ],
+      "objective": 0.6338889069282284
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.645978961238354,
+        0.5895054005871522,
+        0.5907055481775676
+      ],
+      "objective": 0.6292169151815559
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7261844683232656,
+        0.6278156050228691,
+        0.630992242921865
+      ],
+      "objective": 0.697150305017996
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6851722289529034,
+        0.6028046192744175,
+        0.612334004329504
+      ],
+      "objective": 0.6618913538076205
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7066652565111782,
+        0.6380381152739373,
+        0.5706844650476056
+      ],
+      "objective": 0.6759740666060562
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.678276317262461,
+        0.6362205429971617,
+        0.5753311766599856
+      ],
+      "objective": 0.6565261800322948
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6530399481384045,
+        0.5965493572488523,
+        0.6307181361406679
+      ],
+      "objective": 0.6412180877053112
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6463507071863515,
+        0.5878596084648476,
+        0.6214350521378065
+      ],
+      "objective": 0.6338396941208442
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6538154043401571,
+        0.6005049828247997,
+        0.5831914423200019
+      ],
+      "objective": 0.6352252468098303
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6492974974071862,
+        0.5994308798062671,
+        0.5859946585029646
+      ],
+      "objective": 0.6323220789314151
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7097263749246242,
+        0.6328277918124077,
+        0.623367055774651
+      ],
+      "objective": 0.6852376895852959
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6858095681266156,
+        0.6029540453568278,
+        0.5988811256571152
+      ],
+      "objective": 0.6603419733407224
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6926834917585368,
+        0.5919809688638079,
+        0.5816604938221218
+      ],
+      "objective": 0.6609246636338653
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.675362239115961,
+        0.5886659240490321,
+        0.5848799639534646
+      ],
+      "objective": 0.6487854505815474
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6631677326886796,
+        0.5862684312246409,
+        0.6061018484574042
+      ],
+      "objective": 0.6430729548343825
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6631076429358586,
+        0.5796063159527844,
+        0.5960836145492764
+      ],
+      "objective": 0.6405288396304102
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6645096217164015,
+        0.5732454630153588,
+        0.5779073568332334
+      ],
+      "objective": 0.6378296581787699
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6635748606989137,
+        0.5732047628844775,
+        0.5808497268546425
+      ],
+      "objective": 0.6376105759501076
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7161042995363794,
+        0.6422877162986956,
+        0.6327040623249633
+      ],
+      "objective": 0.6925217764690145
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6814683830230869,
+        0.600614785174647,
+        0.60165981564454
+      ],
+      "objective": 0.6573690582390388
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7000757621582656,
+        0.5916077581024278,
+        0.5485402023927942
+      ],
+      "objective": 0.6610752275850693
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6720777514571817,
+        0.585543507529121,
+        0.5582035533217679
+      ],
+      "objective": 0.6420164851476606
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6531733602217914,
+        0.5835313608879398,
+        0.6096935339386549
+      ],
+      "objective": 0.6362050863792432
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6472323837032253,
+        0.5747646758788691,
+        0.5994844636618598
+      ],
+      "objective": 0.6292000395233671
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6535508145334146,
+        0.5648607076872277,
+        0.5636166927631765
+      ],
+      "objective": 0.6267571802409508
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6480691034938536,
+        0.5661944322304799,
+        0.568813639034468
+      ],
+      "objective": 0.6238995831354398
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6932738038732112,
+        0.6274498042955486,
+        0.6419150491624915
+      ],
+      "objective": 0.675696390729954
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6696619613342867,
+        0.6042651033377896,
+        0.613377110750158
+      ],
+      "objective": 0.6514097050471928
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6895215622130073,
+        0.611678278049871,
+        0.5971629327498702
+      ],
+      "objective": 0.6639912751690664
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6761219397721132,
+        0.6139233233563021,
+        0.6022511047897752
+      ],
+      "objective": 0.6557115220623908
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6447289079172815,
+        0.5847328538573376,
+        0.6339386984683965
+      ],
+      "objective": 0.6341109683909573
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.641862196922333,
+        0.5876597027168018,
+        0.6224954855912219
+      ],
+      "objective": 0.6308268160918367
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6492964365722834,
+        0.5922382301898658,
+        0.6044348197138673
+      ],
+      "objective": 0.6340084630861584
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.648293836184744,
+        0.5923256734631501,
+        0.6068954449256717
+      ],
+      "objective": 0.6336888530876441
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.72392253056059,
+        0.6361393697727961,
+        0.6413077469351377
+      ],
+      "objective": 0.698362838898603
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6859306839070886,
+        0.6021838314516975,
+        0.6100827556006245
+      ],
+      "objective": 0.6619914667928104
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7028215439504918,
+        0.586157902992547,
+        0.5612917928309817
+      ],
+      "objective": 0.6640925351388736
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6819982475206007,
+        0.5854795430932488,
+        0.5604009161936488
+      ],
+      "objective": 0.6492808421574552
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6524894985647139,
+        0.5796688432139028,
+        0.6238806289286455
+      ],
+      "objective": 0.637275069816682
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6450020228891991,
+        0.5729240054570115,
+        0.6117774749058623
+      ],
+      "objective": 0.6292066380768704
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6538566572121681,
+        0.5652511161760789,
+        0.5783501939257213
+      ],
+      "objective": 0.6292398565637878
+    },
+    {
+      "rule": {
+        "choice": 2,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6454385368918092,
+        0.567565244232949,
+        0.5776221490835823
+      ],
+      "objective": 0.6235850848217461
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7228403562310359,
+        0.551306741052658,
+        0.6870740806531022
+      ],
+      "objective": 0.6917453726175893
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7131522419449025,
+        0.5502549463835935,
+        0.6625081107452779
+      ],
+      "objective": 0.6811210279307625
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7205651376963799,
+        0.577088192885474,
+        0.5795237362197131
+      ],
+      "objective": 0.677887385753244
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.700183591841569,
+        0.5794346948148672,
+        0.5877760766367164
+      ],
+      "objective": 0.6652101300068358
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6794773153357476,
+        0.5509104277011949,
+        0.6654784004071203
+      ],
+      "objective": 0.6580924449512706
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6779442553319729,
+        0.5584282485371743,
+        0.6513401217184729
+      ],
+      "objective": 0.6560262342707281
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6855130492632592,
+        0.571524177089697,
+        0.5911367254007116
+      ],
+      "objective": 0.6542582698578427
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6804519479323305,
+        0.571502320693318,
+        0.5986094997677038
+      ],
+      "objective": 0.6518331366217847
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.725599013553271,
+        0.5533723178818615,
+        0.6845880615581449
+      ],
+      "objective": 0.6936133664032907
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7083959606469745,
+        0.546206160758749,
+        0.6571289378038356
+      ],
+      "objective": 0.67637743723727
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7146743323619473,
+        0.572397888200788,
+        0.5779447291953111
+      ],
+      "objective": 0.672823425262778
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6855230477084853,
+        0.5750435432274752,
+        0.584972681762861
+      ],
+      "objective": 0.6538685671444902
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6738020948695355,
+        0.5515615462125535,
+        0.6655567117485524
+      ],
+      "objective": 0.6542292051028407
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6699416923103348,
+        0.5545264158585571,
+        0.6513913007997325
+      ],
+      "objective": 0.6498468421159779
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6757950931046376,
+        0.5653639873851954,
+        0.5872715665889404
+      ],
+      "objective": 0.6459518982693668
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6684014963580324,
+        0.56427622167865,
+        0.5968971903069592
+      ],
+      "objective": 0.6420570592484641
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7233656267948309,
+        0.5642009663479398,
+        0.6703184001332386
+      ],
+      "objective": 0.6915338437285584
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7081023365366853,
+        0.5563689184293106,
+        0.654956130645038
+      ],
+      "objective": 0.677370392936832
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7153324146172567,
+        0.561762562051932,
+        0.6057901439505586
+      ],
+      "objective": 0.6758655961324533
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.691891109772267,
+        0.5667506583830058,
+        0.6126644552613587
+      ],
+      "objective": 0.6612360438872416
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6793643803585117,
+        0.5609994614523426,
+        0.6525004334341815
+      ],
+      "objective": 0.6575800504839369
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6755927442008249,
+        0.5589020232908954,
+        0.6516429221682617
+      ],
+      "objective": 0.6544966627594511
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6807148787695019,
+        0.5596814019947551,
+        0.6142543158299649
+      ],
+      "objective": 0.6525907728123594
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6748162931680257,
+        0.5598995176245325,
+        0.6204746323020078
+      ],
+      "objective": 0.6494275277065991
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7228917521331174,
+        0.5587852383443532,
+        0.6844456948959975
+      ],
+      "objective": 0.6925088664792348
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7060161786197046,
+        0.5497532160451709,
+        0.6461763569404019
+      ],
+      "objective": 0.673600760981629
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7071420215020822,
+        0.5800366943708758,
+        0.5680181117355994
+      ],
+      "objective": 0.6672076359674288
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6775021664491002,
+        0.58424640652046,
+        0.5836090484879871
+      ],
+      "objective": 0.6494298347656372
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6677946096847909,
+        0.551833308532948,
+        0.6539036245008469
+      ],
+      "objective": 0.648316766734423
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6580501587400881,
+        0.5550938353931177,
+        0.6421620306825918
+      ],
+      "objective": 0.6402234910294181
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6673539187427387,
+        0.5680294300447188,
+        0.5749125333603317
+      ],
+      "objective": 0.6385890376306748
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6535967506434915,
+        0.5693282608176785,
+        0.5861010959385402
+      ],
+      "objective": 0.630832128963877
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7061613043131311,
+        0.5640230584881226,
+        0.6955707355328858
+      ],
+      "objective": 0.6832519821223431
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6882944830466873,
+        0.5567912593777331,
+        0.6473160981874156
+      ],
+      "objective": 0.6624222417674535
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6910228316328203,
+        0.5761554403660781,
+        0.5693191799365417
+      ],
+      "objective": 0.6555371751883672
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6687731683512613,
+        0.5836278797635036,
+        0.5832084488938781
+      ],
+      "objective": 0.6431666671444902
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6654711348411377,
+        0.55766837826612,
+        0.6564025018028501
+      ],
+      "objective": 0.647940426399142
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6562714823387469,
+        0.5585625299605615,
+        0.6368558167747488
+      ],
+      "objective": 0.6387027896474194
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6640180196283892,
+        0.5695971218579188,
+        0.5741376959242971
+      ],
+      "objective": 0.6363728364072049
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6527552572992699,
+        0.5696296777423844,
+        0.5825846277043272
+      ],
+      "objective": 0.6297608259264957
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7280528643804178,
+        0.5556421344010574,
+        0.6912933656626005
+      ],
+      "objective": 0.6966773300758412
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7038620672067377,
+        0.5498251888712549,
+        0.6442051471589901
+      ],
+      "objective": 0.6718079974492532
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7106510335750947,
+        0.5779634875423272,
+        0.5681063541882228
+      ],
+      "objective": 0.6693661997621488
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6761711391553641,
+        0.5799110861373878,
+        0.5838954572852092
+      ],
+      "objective": 0.6478907789221444
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6690827854645662,
+        0.551408772942261,
+        0.6547952859267548
+      ],
+      "objective": 0.6492885586555488
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6593012294753388,
+        0.5548091186955838,
+        0.6418180356598375
+      ],
+      "objective": 0.6410049337860504
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6693293329988667,
+        0.5630101137209812,
+        0.5765831712470159
+      ],
+      "objective": 0.6394695258444063
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6538488440820728,
+        0.5641818288981838,
+        0.5869208493760371
+      ],
+      "objective": 0.6303595925985841
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7258931619183846,
+        0.5615316897442728,
+        0.6920780462353102
+      ],
+      "objective": 0.6961666737398067
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7120995192745324,
+        0.5502024569105182,
+        0.6466174089149355
+      ],
+      "objective": 0.6779926433659907
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6984720495444274,
+        0.5846796962169278,
+        0.5691021352951476
+      ],
+      "objective": 0.6619977094079106
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6796303603296847,
+        0.5914760026352028,
+        0.5949791382318603
+      ],
+      "objective": 0.6537095233608388
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6643951225011896,
+        0.5539339896111601,
+        0.6546693353337988
+      ],
+      "objective": 0.6463670844925766
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6576567308289141,
+        0.5552130969610335,
+        0.6411781582245845
+      ],
+      "objective": 0.6398183998580826
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6630593941775459,
+        0.570432051876751,
+        0.5738642623238894
+      ],
+      "objective": 0.6357860230543781
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6522515448162368,
+        0.5713761584893507,
+        0.586618473283294
+      ],
+      "objective": 0.6302752761372625
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7164705262738775,
+        0.5788860636179486,
+        0.6529895821095704
+      ],
+      "objective": 0.6863107152508421
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7054411084910264,
+        0.5698042629942082,
+        0.6387825699018629
+      ],
+      "objective": 0.6750968008781292
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7113631516293055,
+        0.5679363906075051,
+        0.5929708519123741
+      ],
+      "objective": 0.6720902925184957
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6913449539062958,
+        0.5670744406183921,
+        0.6024221376750084
+      ],
+      "objective": 0.6593659544784172
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6762162205810066,
+        0.5722315830167485,
+        0.6336585932816278
+      ],
+      "objective": 0.6542348808514611
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6760752500395637,
+        0.5698731038910427,
+        0.6342302702940801
+      ],
+      "objective": 0.653868181155463
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6790589664457513,
+        0.5655902848568976,
+        0.597485012574376
+      ],
+      "objective": 0.649802571126717
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6765447302203199,
+        0.5654206631884147,
+        0.6053628375940681
+      ],
+      "objective": 0.6491988362715964
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7151948237967315,
+        0.5775133359679385,
+        0.6676326838962701
+      ],
+      "objective": 0.6874082796373434
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7057097954947985,
+        0.5658150384529875,
+        0.6399782927414353
+      ],
+      "objective": 0.6748658565255223
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7015477986352243,
+        0.5636783728606243,
+        0.5846546357652204
+      ],
+      "objective": 0.6633334103385338
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6833597872796657,
+        0.5648126758417465,
+        0.5970603240129095
+      ],
+      "objective": 0.6526328010739644
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6744828750184099,
+        0.5667229626523995,
+        0.6339861199538676
+      ],
+      "objective": 0.652244374903827
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6691851333558105,
+        0.5645595946659304,
+        0.6335500367313011
+      ],
+      "objective": 0.6481460380586521
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6746553866791782,
+        0.5591645915939792,
+        0.5947275398084967
+      ],
+      "objective": 0.6453425903857962
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6646153023587754,
+        0.5591069183955641,
+        0.6002887138441159
+      ],
+      "objective": 0.6391400564870948
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7059079823949727,
+        0.5621528189372601,
+        0.6883653641714903
+      ],
+      "objective": 0.6817133151427934
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7007642627450467,
+        0.5529672611857316,
+        0.6535355938910172
+      ],
+      "objective": 0.6715104121830451
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6840872543401834,
+        0.5700551120503892,
+        0.5818305130100914
+      ],
+      "objective": 0.6516439217972004
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6719434456908526,
+        0.5878079016491548,
+        0.5954892024585106
+      ],
+      "objective": 0.6478549775997466
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6644062219461165,
+        0.5541690174780488,
+        0.6637431378849272
+      ],
+      "objective": 0.647771178666728
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6585840752123183,
+        0.5571003093840708,
+        0.6482124527508102
+      ],
+      "objective": 0.641805766968855
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6640948230514533,
+        0.5674304791674952,
+        0.589893032265815
+      ],
+      "objective": 0.6384649028510139
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6550040769808826,
+        0.5688533268083531,
+        0.6001818776533935
+      ],
+      "objective": 0.6338581345558798
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7137643541350812,
+        0.5809248913818458,
+        0.6743277393208176
+      ],
+      "objective": 0.6879229424999564
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7065919772290139,
+        0.5680621981594038,
+        0.6544348094698399
+      ],
+      "objective": 0.6779889352046964
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6946901591936804,
+        0.5649222239501598,
+        0.5965238725036364
+      ],
+      "objective": 0.6605000259036458
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6806750818472761,
+        0.5671188892092449,
+        0.6069701215626503
+      ],
+      "objective": 0.6525859089088775
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6720319117308757,
+        0.5687157189333384,
+        0.6412012731092159
+      ],
+      "objective": 0.6519098870179961
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6634792701485331,
+        0.5655261269990732,
+        0.6443705715610814
+      ],
+      "objective": 0.6459199938879965
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6712596546133361,
+        0.5597205301636896,
+        0.608329123545077
+      ],
+      "objective": 0.6450892062856504
+    },
+    {
+      "rule": {
+        "choice": 3,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6602904582123067,
+        0.5621760499970242,
+        0.6132988985639882
+      ],
+      "objective": 0.6385245630327665
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7025821522716826,
+        0.5509236452924073,
+        0.6849179557736866
+      ],
+      "objective": 0.6771837467500921
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7047027933147345,
+        0.5490477490515898,
+        0.6650760584342291
+      ],
+      "objective": 0.6754105264431871
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7091745283179546,
+        0.5722404648024451,
+        0.5774249410504196
+      ],
+      "objective": 0.6688719807004979
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6964296264301068,
+        0.5740425967984036,
+        0.5840326005264517
+      ],
+      "objective": 0.6612120180998031
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6809154149113711,
+        0.5488560903331171,
+        0.6731790679455728
+      ],
+      "objective": 0.6599460641797632
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.677992181135876,
+        0.5558856125095,
+        0.6519433787397042
+      ],
+      "objective": 0.655768875482494
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6841105361322913,
+        0.5680741827472263,
+        0.5865731952774094
+      ],
+      "objective": 0.6520744819962994
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6788525548650425,
+        0.5679439275574756,
+        0.5965423373853542
+      ],
+      "objective": 0.6498697281469543
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.702799614184878,
+        0.5515038103787542,
+        0.6807303419106902
+      ],
+      "objective": 0.6767948527728314
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.699091643599059,
+        0.5442321739509745,
+        0.6603661264794228
+      ],
+      "objective": 0.6700538955839008
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7009553430107067,
+        0.5695114209420659,
+        0.5725572176041153
+      ],
+      "objective": 0.661979035889422
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.683403294967016,
+        0.5695562710041375,
+        0.5805760157900318
+      ],
+      "objective": 0.6509021494960366
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6724362233966714,
+        0.549887354593851,
+        0.6713109840001636
+      ],
+      "objective": 0.6538851071667722
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6676262826791084,
+        0.5519992356899768,
+        0.6526789821807532
+      ],
+      "objective": 0.6480401305559853
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6742350952261925,
+        0.5621633047231399,
+        0.5844705932267279
+      ],
+      "objective": 0.643959651350815
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "cost_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6658559647197407,
+        0.5611249230437506,
+        0.5942717283827313
+      ],
+      "objective": 0.6394086730177908
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7127335876194764,
+        0.564631038042436,
+        0.6755930247821162
+      ],
+      "objective": 0.6849471207573163
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6963764248674604,
+        0.5548610857857521,
+        0.6559533305359511
+      ],
+      "objective": 0.6690856598554777
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.700830724328987,
+        0.5627919502668818,
+        0.5989619682395347
+      ],
+      "objective": 0.6648445948062535
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6828505060373957,
+        0.5622044438439251,
+        0.6072275501988987
+      ],
+      "objective": 0.6534101533326007
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6704680159627089,
+        0.5601047699066813,
+        0.6534403715823531
+      ],
+      "objective": 0.6513593823972514
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6700973087991648,
+        0.5569604712599504,
+        0.6512674282136787
+      ],
+      "objective": 0.6503023010804598
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6698611349170696,
+        0.55612343158863,
+        0.6115314345234706
+      ],
+      "objective": 0.6440510243587638
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_bartlett",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6690635887103883,
+        0.5583288960590121,
+        0.6188182791772522
+      ],
+      "objective": 0.6449165883827115
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7053287025928835,
+        0.5575468142872678,
+        0.692596848786133
+      ],
+      "objective": 0.6812516412760286
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6953996398263101,
+        0.5470112637024865,
+        0.6557932998956539
+      ],
+      "objective": 0.6672004324181382
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7052020162585009,
+        0.5754968387444127,
+        0.566710554723624
+      ],
+      "objective": 0.6649725204011561
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6734901876941048,
+        0.5780629416221785,
+        0.5802858723533519
+      ],
+      "objective": 0.6451954534822031
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6626158952313017,
+        0.5489469085769403,
+        0.6655086128051355
+      ],
+      "objective": 0.6475904495348312
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6530783520805821,
+        0.5516787961136527,
+        0.6441793106735295
+      ],
+      "objective": 0.6365335624744848
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.66333718355166,
+        0.565266230276914,
+        0.57266938966461
+      ],
+      "objective": 0.6350263714773907
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6493104337536965,
+        0.565527710328423,
+        0.5834593648087294
+      ],
+      "objective": 0.6268653648981604
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6938632633326579,
+        0.5670780462196271,
+        0.693457429088613
+      ],
+      "objective": 0.6747846056290966
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6828175780527614,
+        0.5546565484024952,
+        0.653595514352633
+      ],
+      "objective": 0.6592101140502022
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6850054863685708,
+        0.5742494179123474,
+        0.5679443175065401
+      ],
+      "objective": 0.6508329007708328
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6645646417075308,
+        0.5796572825178891,
+        0.5801876186028115
+      ],
+      "objective": 0.6391719843633767
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6633291503769303,
+        0.5589705192450978,
+        0.6659686343208927
+      ],
+      "objective": 0.649522994467929
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6524614487415912,
+        0.5576143719585249,
+        0.6391109441601586
+      ],
+      "objective": 0.6362318115369163
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6610113714822909,
+        0.5694344206280473,
+        0.5722988174383696
+      ],
+      "objective": 0.6339679457475662
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "finite",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6483711282884421,
+        0.5675595207992614,
+        0.5807823246005056
+      ],
+      "objective": 0.6261110666118745
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7157599948857164,
+        0.5567789315139354,
+        0.6969636930474862
+      ],
+      "objective": 0.6890933901042147
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6949374347214106,
+        0.5464749160213119,
+        0.6524859720096332
+      ],
+      "objective": 0.6663003375096291
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7067650902690696,
+        0.572658414019107,
+        0.566743450496476
+      ],
+      "objective": 0.6656458428656862
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6737577860976384,
+        0.573895557344457,
+        0.5817779301112282
+      ],
+      "objective": 0.6449814733866996
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6647722394881773,
+        0.5479602999113482,
+        0.6634181309134828
+      ],
+      "objective": 0.6470473322654489
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6529460705979208,
+        0.5512363853644735,
+        0.6435567440693502
+      ],
+      "objective": 0.6362812188336182
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6650891678890096,
+        0.5602872236550281,
+        0.5726843455796118
+      ],
+      "objective": 0.6355081529075028
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "quoted",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6485506084216442,
+        0.5606150081683343,
+        0.5842267149438476
+      ],
+      "objective": 0.6257116843619783
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7074480781755533,
+        0.5604538163160162,
+        0.6996405324777862
+      ],
+      "objective": 0.6842278070419578
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.7031534164249288,
+        0.5483958577917442,
+        0.6568376761261985
+      ],
+      "objective": 0.6729924215851416
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6868918085649006,
+        0.5791611368086053,
+        0.5682459032789375
+      ],
+      "objective": 0.6529353220085619
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6740848101665188,
+        0.584640636127375,
+        0.5908722248329362
+      ],
+      "objective": 0.64818629626061
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6622944894622884,
+        0.5506501009574136,
+        0.6663963794542197
+      ],
+      "objective": 0.6484191541809091
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6543498042374872,
+        0.5522426436904926,
+        0.6449422471764602
+      ],
+      "objective": 0.637622596596284
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6604425540097377,
+        0.5673329092522923,
+        0.571934716633929
+      ],
+      "objective": 0.6331999316897496
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "hybrid",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6488739018504884,
+        0.567871489759097,
+        0.5838420823213898
+      ],
+      "objective": 0.6269687671074149
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7025404306944597,
+        0.5814508967988802,
+        0.6608164451613908
+      ],
+      "objective": 0.6781184027801626
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6946970568633581,
+        0.5692765194880368,
+        0.6396050295668526
+      ],
+      "objective": 0.6676201721625842
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6959465729025603,
+        0.5686467474146447,
+        0.5887141316776031
+      ],
+      "objective": 0.6607667328956295
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6806667822317769,
+        0.5658887272347808,
+        0.6013406203842557
+      ],
+      "objective": 0.6515511497050994
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.668556782428106,
+        0.5726780964657834,
+        0.6368222251756952
+      ],
+      "objective": 0.649414795945896
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6707928424470352,
+        0.5688624880271094,
+        0.6347957787142899
+      ],
+      "objective": 0.6501037297241345
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6706195317123177,
+        0.5652761557870956,
+        0.5965308156520615
+      ],
+      "objective": 0.6437047179144959
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6712365772418548,
+        0.5645547291893862,
+        0.6057396266712607
+      ],
+      "objective": 0.6454097574483955
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7007055925202932,
+        0.5806117791400172,
+        0.6753888023329182
+      ],
+      "objective": 0.6788940019851456
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6861589160299209,
+        0.5646676377802018,
+        0.6421876722498251
+      ],
+      "objective": 0.6613395377254487
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6970554135043271,
+        0.5626825254329365,
+        0.5813842507656077
+      ],
+      "objective": 0.6595488058828106
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6731699668610756,
+        0.5615998677057966,
+        0.5944638327566899
+      ],
+      "objective": 0.6446285318721259
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6644562478518118,
+        0.5673717225359549,
+        0.6385211348322049
+      ],
+      "objective": 0.6460033021014923
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6594670443699763,
+        0.5625946299302812,
+        0.6352441805577052
+      ],
+      "objective": 0.6413027526321814
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6666120913189952,
+        0.5584162890580744,
+        0.5936678852359741
+      ],
+      "objective": 0.6394410900674039
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "risk_micro",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6571184137515849,
+        0.5573330666655895,
+        0.5986667336811539
+      ],
+      "objective": 0.6333828596781209
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6900420803597597,
+        0.559538068568954,
+        0.6920881253550866
+      ],
+      "objective": 0.6718987100878677
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6883534114057897,
+        0.5498575205763093,
+        0.6597183626642253
+      ],
+      "objective": 0.663283770470133
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6771485592528567,
+        0.566678970395633,
+        0.5812639307726803
+      ],
+      "objective": 0.6461954266522467
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6669789685007647,
+        0.5805003737814017,
+        0.5913187800143755
+      ],
+      "objective": 0.6426581510199019
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6593338165919713,
+        0.5516470759890756,
+        0.6718555754578022
+      ],
+      "objective": 0.6519460367076186
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6524645359224909,
+        0.5540583363972554,
+        0.6503993481802447
+      ],
+      "objective": 0.6373938278323686
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.659340700443679,
+        0.5644589428570801,
+        0.5870781335206606
+      ],
+      "objective": 0.6342690517672365
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6488615590203112,
+        0.5649002719603698,
+        0.5971483178714202
+      ],
+      "objective": 0.6285103797889864
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.7013718184693926,
+        0.576438911114141,
+        0.6840318197623323
+      ],
+      "objective": 0.6800308825600458
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6886629903475999,
+        0.5641305342546757,
+        0.6566126160462658
+      ],
+      "objective": 0.6651755657884613
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6852849631890513,
+        0.5609323145936611,
+        0.5935068121372172
+      ],
+      "objective": 0.6528653432419678
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.06,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6715559639550926,
+        0.5628196871302158,
+        0.6021502754143085
+      ],
+      "objective": 0.6448346691502436
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6594242610192639,
+        0.5649957742383644,
+        0.6463064495977766
+      ],
+      "objective": 0.6432923162889059
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "fixed",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6529554369398232,
+        0.5624402018413551,
+        0.6410953226287499
+      ],
+      "objective": 0.637599134528392
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "raw"
+      },
+      "ratio": [
+        0.6616777519022585,
+        0.5581373368318576,
+        0.604897841611101
+      ],
+      "objective": 0.6376297030980247
+    },
+    {
+      "rule": {
+        "choice": 4,
+        "family": "empirical_risk",
+        "ridge": 0.5,
+        "memory": "rolling",
+        "weight": "scaled"
+      },
+      "ratio": [
+        0.6516849945137139,
+        0.559217877832721,
+        0.6101924410252345
+      ],
+      "objective": 0.6315910439882931
+    }
+  ],
+  "selected": {
+    "model": {
+      "choice": 2,
+      "family": "empirical_risk",
+      "ridge": 0.5,
+      "memory": "rolling",
+      "weight": "scaled"
+    },
+    "control": {
+      "choice": 2,
+      "family": "risk_bartlett",
+      "ridge": 0.5,
+      "memory": "rolling",
+      "weight": "raw"
+    },
+    "model_fixed_leg": {
+      "choice": 0,
+      "family": "finite",
+      "ridge": 0.5,
+      "memory": "fixed",
+      "weight": "scaled"
+    },
+    "control_fixed_leg": {
+      "choice": 0,
+      "family": "cost_bartlett",
+      "ridge": 0.5,
+      "memory": "fixed",
+      "weight": "raw"
+    }
+  },
+  "development": 6985,
+  "folds": [
+    [
+      2011,
+      2014
+    ],
+    [
+      2014,
+      2016
+    ],
+    [
+      2016,
+      2019
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "cutoff": 20140101,
+    "n": 5854,
+    "last_exit": 20131227,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20140401,
+    "n": 6366,
+    "last_exit": 20140328,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20140701,
+    "n": 6868,
+    "last_exit": 20140630,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20141001,
+    "n": 7661,
+    "last_exit": 20140930,
+    "reserved": 0
+  }
+]

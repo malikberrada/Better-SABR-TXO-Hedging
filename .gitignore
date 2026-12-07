@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+build/
+dist/
+dist_wheels/
+*.egg-info/
+reproduction/
+verification*/
+cache_taifex/
+raw_replay/
+refit/

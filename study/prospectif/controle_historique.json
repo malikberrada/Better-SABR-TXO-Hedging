@@ -1,0 +1,12 @@
+{
+  "1": {
+    "rows": 109,
+    "days": 3,
+    "max_daily_sse_difference": 0.0
+  },
+  "2": {
+    "rows": 68,
+    "days": 2,
+    "max_daily_sse_difference": 0.0
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "sources": [
+    {
+      "id": "20261020",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/46d083987ca3505cfa77b4eb82a443aae9b991fc/docs/data.json",
+      "sha256": "102103ad3350a21a95ad11de4ac5dc1659b5ce3624fbe9bd6a24a949bcf11f51"
+    },
+    {
+      "id": "20261021",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/ceaaf6e463f3b67648b64a0bcfc6788d3ab4e815/docs/data.json",
+      "sha256": "f9b733fea2a7eff3e679765fe0a90c8d63ef33e0715ac000308240653adbed22"
+    },
+    {
+      "id": "20261022",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/ef6ece77874173edc4e0ab26756cd349336183db/docs/data.json",
+      "sha256": "e7a4a1f11cef95bda95b6289c91bb07255ec64862cf51633d6e091abfcaec5c2"
+    },
+    {
+      "id": "20261027",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/a026c569e9f904d4247ba059bf911bf35099024f/docs/data.json",
+      "sha256": "71f042a9021f7209de48227fa6d54ddcf62b109991671ebfe67ef68c85ce97fd"
+    },
+    {
+      "id": "20261028",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/cc7940b259410f3dfd4140e743ccbf95a8296f22/docs/data.json",
+      "sha256": "40c40cdbc748389f9b776f3fe56bea8c9d03c4dd1de192941f0db70eebcc8269"
+    },
+    {
+      "id": "20261029",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/74558cdcbb6005d282c4233a262298a705954d1e/docs/data.json",
+      "sha256": "2486c1546b84d2fd24d00f83f43540d0df33e66d92d1edd378b67d453819f163"
+    },
+    {
+      "id": "20261030",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/2044da145f35b1a278c231ef35145560869bb311/docs/data.json",
+      "sha256": "a8daa5f949b3c510a13c8de7b0c18f6143e11369821a41cb6dfafdbef73ba8b3"
+    },
+    {
+      "id": "20261102",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/c9cd56c596b58390231df20d0b2362fa0f845e94/docs/data.json",
+      "sha256": "7135a4080835ac12a2831f2ddad2ec3a8a87d7a078dd25a1977887495dec2e08"
+    },
+    {
+      "id": "20261103",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/c96b29ad679f54ff32e836631abd0aa8a2b8c3d1/docs/data.json",
+      "sha256": "2c8d475a985ab1f436269c1f6f2b9f770106dbc9349eb775325c6aa25f48985e"
+    },
+    {
+      "id": "20261104",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/c1c66169a48f6944f01e917c6aa014b74a6e48aa/docs/data.json",
+      "sha256": "670d5488835109a6c20a3b01ecc4351ee03d0e4dd621bc5261188726206b8e9b"
+    },
+    {
+      "id": "20261105",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/70d4d977ba5a6c72f46652281ea9f0b5dc69d6c6/docs/data.json",
+      "sha256": "fcc3542d0985fcf4840c6f8e6a555e726b929291c886125cd03a10fa7c21a313"
+    },
+    {
+      "id": "20261106",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/11ee67c45ec12e252a9432fed44bacd42f3ea9e2/docs/data.json",
+      "sha256": "c2b3c36098a13b77534f09e0bfbe36dbc6aeae855511a03a7cc921676244e56c"
+    },
+    {
+      "id": "20261109",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/03ddae4911b134ffdc0cb03ba3b51d5d0e1d4973/docs/data.json",
+      "sha256": "cef5a43679282e1700cc4f946403026f4816da0600c2d2ee8f59b3d468069dae"
+    },
+    {
+      "id": "20261110",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/83f4e0fd92e970e1255a62f7127d3669d5e45630/docs/data.json",
+      "sha256": "0c31be5dc6bd558d7b3e2d0d33bc2ff65a7136e2ae719db850efa120178e5e5d"
+    },
+    {
+      "id": "20261111",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/3cf69fdb39540ac4c9b1126536982d98a474ee8f/docs/data.json",
+      "sha256": "b25b04edd9882470161d54f04092bb7c1c531a68d5897425a6e8321216f6fc8a"
+    },
+    {
+      "id": "20261112",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/80cc26d7c1ebf1f27336628e6d95b38d8097b63e/docs/data.json",
+      "sha256": "dc2014bf6975663e391da456c7d553bfb844f3a49e832bf6f056eda5962ac5b9"
+    },
+    {
+      "id": "20261113",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/be8893d15ddf98978818ef155f07722b9db1f046/docs/data.json",
+      "sha256": "97cf3d51077d7b4fb026b206eeb152a265f13aed4fd7bdb70ece5c0fd6834300"
+    },
+    {
+      "id": "20261116",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/8808a3ce0e97060dd0ea850cc231caafe946cf92/docs/data.json",
+      "sha256": "b99bb371ea7bb006bee3d005f255ecc686c4cbca7d1f023ee57b44bed18c71c0"
+    },
+    {
+      "id": "20261117",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/8714fc5aa5804695d76367258271737a82f29e73/docs/data.json",
+      "sha256": "1eb2115be9d08e7452aa80070f71c3739f950da1e9c76f23a47afd5af78b6e48"
+    },
+    {
+      "id": "20261118",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/39fc034d91cd08d4ece6d1ba2127f004f9ba063c/docs/data.json",
+      "sha256": "1e716c14b5a53f36d5a9443c6506b04f21ad4b4c0a9acadc6af59b617ba895c2"
+    },
+    {
+      "id": "20261119",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/0ae2d3e97a283ae0a55784ae55bf7d4ea640a85e/docs/data.json",
+      "sha256": "738d7cbaef01d31426f5cee5492ca7ada683bdce2eff28aecb5d895f654d2183"
+    },
+    {
+      "id": "20261120",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/0e5c935207b3d5040a4ad2bc61e768e1b67e536a/docs/data.json",
+      "sha256": "57606f503419b687887395d5ef55e388066543256660c79d889445668714079d"
+    },
+    {
+      "id": "20261123",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/06f0d5a5168f03c1c877e8339ae0efb8ecfbdec5/docs/data.json",
+      "sha256": "a61988289dc18004901cb739af000592cfbfc7ee480ec2160a922bd28f69afbb"
+    },
+    {
+      "id": "20261124",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/ad8ff1e7087a5f9d7d069096891436a19e54f739/docs/data.json",
+      "sha256": "96ccedbecacd447f9d99b9ee21e1de43a3e8e0c7295d36f2eadfe67e3c383384"
+    },
+    {
+      "id": "20261125",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/91642bd025687ac957095dd573ce02c46819ebd7/docs/data.json",
+      "sha256": "6de6c458fbd0087013e75fc6d91a4a08d62d63acbe71ea462e0d058ff66e2eb3"
+    },
+    {
+      "id": "20261126",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/7855d28e692178437aa2e57d0154be8c200bbf1f/docs/data.json",
+      "sha256": "08179880bab7cb3dc96860c5da59b727de5e046f68e3a24ca478547aff411529"
+    },
+    {
+      "id": "20261127",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/c2e50813bf7a4d51665890ef02ece0de674c4366/docs/data.json",
+      "sha256": "b6b55772a41f8e28b3c0861da5e577f0d458399787d89ddc1e852db99d861c30"
+    },
+    {
+      "id": "20261130",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/2d826bbdb33e40ab7ddff3a1dee4870f6a01758b/docs/data.json",
+      "sha256": "ed91d956b64f1053a278e7433c6585108773c66c7ac3f8a650bff54ca11bb812"
+    },
+    {
+      "id": "20261201",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/7efe3c4e0e2f35e653562e98b89357395b1d045b/docs/data.json",
+      "sha256": "b61be6869943da91be8ac9dfd3b33c54c0e0bf8285df06c000fe80fe87276c43"
+    },
+    {
+      "id": "20261203",
+      "kind": "option",
+      "url": "https://raw.githubusercontent.com/sam781201/tw-options-gex-dashboard/da489d060a485e59c2fbbe06a86e55cd26225251/docs/data.json",
+      "sha256": "5ec39722a3b52f0cbc5b6ee8844f3d3a09189572f8a5eff7bdc0c26c83fef84e"
+    },
+    {
+      "id": "tx",
+      "kind": "tx",
+      "url": "https://raw.githubusercontent.com/thomas500-wu/thomas_tx-daily-report/9266f2063d4faf6ec11452c919b9811f7986c342/data/tx_daily.csv",
+      "sha256": "25e2910378106e3ac29d233e89cce13f4ecb525f979fa4ad0b861a28fce70b5f"
+    },
+    {
+      "id": "book20261124",
+      "kind": "bookgz",
+      "url": "https://raw.githubusercontent.com/malikberrada/HestonImproveSmileVolatility/58f1bb2714dc335bf1961778e28c88b31d3d0b0a/data/20261124.csv.gz",
+      "sha256": "b906768a67f77f64adeec641db9979176721d27758ca21717072ed721376de0f"
+    },
+    {
+      "id": "book20261204",
+      "kind": "book",
+      "url": "https://www.taifex.com.tw/data_gov/taifex_open_data.asp?data_name=DailyMarketReportOpt",
+      "snapshot": "20261204_options.csv.gz",
+      "sha256": "29d015a676d1323958753a125c7819c24a5f9bec19c697d63396aeb924f73997"
+    },
+    {
+      "id": "estr",
+      "kind": "rate",
+      "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2020-01-01&endPeriod=2020-02-28&format=csvdata",
+      "sha256": "841ea0711116c2b0a6c8ff41ab862e19266a3bd19dbccea86e4bab187c7a40e0"
+    }
+  ],
+  "expiries": {
+    "202610": "20261021",
+    "202610F4": "20261023",
+    "202610F5": "20261030",
+    "202610W4": "20261028",
+    "202611": "20261118",
+    "202611F1": "20261106",
+    "202611F2": "20261113",
+    "202611F3": "20261120",
+    "202611F4": "20261127",
+    "202611W1": "20261104",
+    "202611W2": "20261111",
+    "202611W4": "20261125",
+    "202612": "20261216",
+    "202612F1": "20261204",
+    "202612F2": "20261211",
+    "202612F3": "20261218",
+    "202612W1": "20261202",
+    "202612W2": "20261209",
+    "202701": "20270120",
+    "202702": "20270217",
+    "202703": "20270317",
+    "202706": "20270616"
+  },
+  "calendar_urls": [
+    "https://www.taifex.com.tw/cht/3/optDailyMarketView"
+  ],
+  "calendar_queries": [
+    "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F10%2F20&queryEndDate=2026%2F10%2F30",
+    "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F11%2F01&queryEndDate=2026%2F11%2F30",
+    "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F04"
+  ]
+}

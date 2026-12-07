@@ -1,0 +1,35 @@
+name: Reproduce the TXO hedging benchmarks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  replicate:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-build.txt
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt -r requirements-build.txt
+      - name: Build the study and native CPU wheels
+        run: python build_wheels.py --dist dist_wheels
+      - name: Install the wheels
+        run: python -m pip install --no-index --no-deps --find-links=dist_wheels better-sabr-txo==0.10.0 better-sabr-txo-cpu==0.10.0
+      - name: Check the installed native engine
+        run: python -I -X utf8 -m better_sabr verifier
+      - name: Recalculate all SABR and Bartlett comparisons
+        run: python -I -X utf8 -m better_sabr reproduce --out reproduction

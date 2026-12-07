@@ -1,0 +1,22 @@
+{
+  "rule": "jointquote/responsive/quotes",
+  "locked_on": "2026-12-06",
+  "opens_from": "20261207",
+  "closes_through": "20271203",
+  "selection": "Maximise the smaller of the two historical reserved point gains across the preregistered menu. Selected retrospectively, prospective confirmation only.",
+  "primary_fixed_for_prospective": true,
+  "updates": "Q4 2026 challenger coefficients and 2026 quote trees held fixed throughout. Opening features and shocks use only available observations. All 123 comparator rules follow their original prospective schedule.",
+  "quote_training": {
+    "year": 2026,
+    "n": 132000,
+    "last_training_exit": 20251231,
+    "reserved_used": false
+  },
+  "joint_last_training_exit": 20260930,
+  "files": {
+    "joint_202610.npz": "ac49b511ad7c0d70d93fa182f0b1970f8dc0020759f5b07fbbaaf19df944f8f0",
+    "liquidation_2026.npz": "781f59b26ed13e21fdbfc9439bacf10a871d3dca977709e442d6196f295d6bc0"
+  },
+  "code_sha256": "ed84d56585958979131eb6b92844c056676863c4f0db2966759d78b5111ede92",
+  "inference": "10000 draws, seed 73091, circular blocks of five opening sessions. Reselect strongest of the 123 on each draw. Two one-sided 97.5% lower confidence limits; both must exceed 1% or 2%."
+}

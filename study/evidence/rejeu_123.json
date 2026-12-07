@@ -1,0 +1,16 @@
+{
+  "1": {
+    "n": 28119,
+    "sessions": 1828,
+    "controls": 123,
+    "largest_rmse_difference_bp": 0.0,
+    "verified": true
+  },
+  "2": {
+    "n": 23755,
+    "sessions": 1731,
+    "controls": 123,
+    "largest_rmse_difference_bp": 0.0,
+    "verified": true
+  }
+}

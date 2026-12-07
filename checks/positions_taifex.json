@@ -1,0 +1,34 @@
+{
+  "positions": "portefeuilles publiés 0.10.0",
+  "cotations": "CSV TAIFEX vérifiés par SHA-256",
+  "controles_bartlett": "sommes quotidiennes publiées des 123 variantes",
+  "periode": "2019-2026",
+  "fichiers_taifex": 192,
+  "horizons": {
+    "1": {
+      "rmse": 53.37274425067186,
+      "best": 53.8974178211052,
+      "gain": 0.9734669890398506,
+      "low": -0.28864282913839906,
+      "high": 1.3677629503655022,
+      "couvertures": 28119,
+      "seances": 1828,
+      "meilleur_bartlett": "risk_bartlett/3/0.5/rolling/scaled",
+      "variantes_battues": 123,
+      "ecart_max_flux_reference_pb": 4.547473508864641e-13
+    },
+    "2": {
+      "rmse": 53.59329106990535,
+      "best": 53.462000579710214,
+      "gain": -0.24557721142399735,
+      "low": -3.6101864623748465,
+      "high": 1.7717732492938976,
+      "couvertures": 23755,
+      "seances": 1731,
+      "meilleur_bartlett": "cost_bartlett/3/0.06/rolling/scaled",
+      "variantes_battues": 119,
+      "ecart_max_flux_reference_pb": 3.694822225952521e-13
+    }
+  },
+  "metriques_principales_identiques_a_six_decimales": true
+}

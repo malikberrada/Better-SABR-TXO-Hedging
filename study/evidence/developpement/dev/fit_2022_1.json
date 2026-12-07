@@ -1,0 +1,26 @@
+[
+  {
+    "cutoff": 20220101,
+    "n": 26595,
+    "last_exit": 20211230,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20220401,
+    "n": 27911,
+    "last_exit": 20220331,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20220701,
+    "n": 29445,
+    "last_exit": 20220630,
+    "reserved": 0
+  },
+  {
+    "cutoff": 20221001,
+    "n": 30439,
+    "last_exit": 20220930,
+    "reserved": 0
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-05T18:59:57.786395+00:00",
+  "tested_through": "20261204",
+  "base_release_sha256": "c4f8f06aa33075d8487ceee50dee0b57267ccd7df38c4c39f5e9cf1eb4e7cc99",
+  "development_tape_sha256": "6249f1a53a161aef69901cc21859d5d3ff9c2a3ff324861abc9d96d6af8f24d8",
+  "files": {
+    "exec_data.py": "779bb345dbc34037b8d900c91e34fea85ba9c2a1f9ae19e452bb444ab7d79886",
+    "exec_model.py": "7eb3afb56a2e4b1a97ee684f5cd4c967a2c0b90dd63323ed701dec6cc3b3d79f",
+    "exec_risk.py": "e568a7b40f9fa0a5bda7bad0a85ba142fc9c80a28a946437a50c0410abf13f85",
+    "exec_history.py": "08b810ca69935e662ecd229b8d627e7d487815dce4e281b26461674b7d3519ac",
+    "exec_fit.py": "b1427e095188d18df94231ecded81e1ac0603ce3e6f00b4f26fd34d70cb2fc80",
+    "exec_train.py": "dd2c4135296c17d995dd99ad29db27770af432af407ff947121c386dfaafc8cf",
+    "exec_eval.py": "21e7d4192fa6d4fcb14ad80d46a16ba9f43c5e500a4c3b8673162f43bcd76b64",
+    "floor_model.py": "3b2f9399c1f03e0f232dada25cef050468ef0f57fe69ee8b3f751c995002ff1d",
+    "floor_data.py": "d1c061515755a926d3fa2e2e20ac10ee2cdf9a7caf59768af7a87a30339f9f52",
+    "durable_pair.py": "b98d60b943a4b7bc955aeac5e7f6643a740d37caa75009f859061469773e530c",
+    "durable_features.py": "2cdadeb547e02eb326c2bba96f98169ba4f6ad9df9875ce0614acf5fa61808a2",
+    "durable_eval.py": "79ae1c03a826e6f953c3b2d2bfb73c8ae78af854796e09cdfa16085f79cde64a",
+    "quoted.py": "7eb9cb09518aa08658010dae8adc3b7a956f48b469f0b703af957eacf2002a74",
+    "quoted_futures.py": "6500de23ce7c5930decfb9946ae1109990aef0925918bc6e49620638609fd328",
+    "benchmark.py": "5f02ce83a27b8f65ce8555a0507d0c5d0611c58354fb5fe626924e051428a384",
+    "native/kernels.ptx": "4ff973f955b74bb6e79b9137fdb048b202a9332ce07cfb6954300ec913eaf282",
+    "native/kernels_sm86.cubin": "77b8459c87cc966c6ad7ebaa5246ecf72dc91b64e637c141cfaf36746362a137",
+    "native/model.h": "8c46188880638571fc57810e0a5d2e67c1970c672a8cc065a5c459dbadabc5f0",
+    "native/engine.cpp": "2cbf2ed08ebe1b9a1f2022994fdc42d9708fc8af85dbe3c48ef9c642440bd765",
+    "native/kernels.cu": "83178aa68ef7274dc38058f3fcd104cb74111e613ef7c21c8ae5368a6cc2538b",
+    "data/exec_protocol.json": "1122f5857c5479bf67c64616fad89afa34091e080a7ff8b169b7de6678ccdddd",
+    "data/exec_selection.json": "3fc830105ae525dc1ac9074488a78fe26ca60da65579ace1534abbccc1996de7",
+    "data/exec_coefficients.json.gz": "f28d2c68f39adccc35e7103ee8c8616071b2ece281b2a4a2d83f7741a16957c7",
+    "data/floor_freeze.json": "e1b53269f2ae2723e1745ae6f924fc60e0f86ab6d393a883a5284c15ab255fe8",
+    "data/durable_sources.json": "c7b11bc9a68dfbe6be38ea2b13ef1ded3e9cab44524776c0cb7c44fdc6f3f4e9"
+  }
+}
