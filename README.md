@@ -1,6 +1,6 @@
 # Better-SABR TXO Hedging
 
-Better-SABR 0.10.0 chooses a TX futures position and a hedge option for each TAIEX index option (TXO). On reserved strikes, it **outperformed classical SABR delta-vega hedging at both tested horizons and all 123 Bartlett variants at one session**.
+Better-SABR 0.10.0 chooses a TX futures position and a hedge option for each TAIEX index option (TXO). On reserved strikes, it **outperformed classical SABR delta-vega hedging and all 123 Bartlett variants over a one-session holding period**.
 
 ## After-fee hedging results
 
@@ -9,7 +9,6 @@ RMSE is expressed in basis points of the entry forward. A positive gain means a 
 | Benchmark | Holding period | Paired hedges | Better-SABR RMSE | Benchmark RMSE | Relative gain | 95% bootstrap interval for gain |
 |---|---|---:|---:|---:|---:|---:|
 | Classical SABR delta-vega | 1 session | 850 | 97.3615 | 112.0263 | **+13.0905%** | +8.4222% to +18.1784% |
-| Classical SABR delta-vega | 2 sessions | 649 | 117.0183 | 142.7613 | **+18.0322%** | +7.8686% to +25.0807% |
 | Best of 123 Bartlett | 1 session | 28,119 | 53.3727 | 53.8974 | **+0.9735%** | −0.2886% to +1.3678% |
 
 The **classical SABR** comparison uses the subset with complete option chains on both dates, from October 20 through December 4, 2026. The SABR smile is refitted with β = 0.5 on nonreserved strikes. The classical hedge uses the same hedge option and sizes it by the vega ratio. The full results also show what happens when SABR keeps the model’s option quantity or hedges with futures alone. [Reference results](study/results/benchmarks.csv)
