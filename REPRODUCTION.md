@@ -1,6 +1,6 @@
 # Reproduction guide
 
-The reference environment is 64-bit CPython 3.12.16 on Linux x86-64. The checkout audit requires the five packages in `requirements.txt`. Each published gain is measured against the benchmark named in its row.
+The Linux reference environment uses 64-bit CPython 3.12.16. Windows CI uses 64-bit CPython 3.12.10, the newest 3.12 Windows build in the GitHub Actions Python manifest for this release. The checkout audit requires the five packages in `requirements.txt`. Each published gain is measured against the benchmark named in its row.
 
 ## Run from a checkout
 
